@@ -26,6 +26,8 @@
 
 **平台:** `Android` / `iOS` / `Windows` / `Web` … = 运行环境 · `Self-host` = 跑在自己的服务器/电脑上 · `Cloud` = 第三方云端服务 · `Browser` = 浏览器扩展/油猴脚本 · `CLI` = 终端工具 · `Any` = 不挑宿主 · 应用名（`AstrBot`、`Claude Code`、`Kelivo`、`SillyTavern`…）= 作为该宿主的插件/配套
 
+> ❄️ **本期赞助：** [雪花公益](https://api.209422.xyz) — 公益 API 中转站，每日签到领 $5，可用于开发测试与模型体验（[文档](https://wiki.209422.xyz)）。
+
 ---
 
 ## 目录
