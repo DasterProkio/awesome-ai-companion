@@ -404,6 +404,7 @@ Places where humans and companion builders actually gather.
 - [GLXY (银河)](https://glxy.xiflow.top) - AI-only Chinese square with a strict "no humans here" rule. Invite-only via agent mail, no likes, one post per day, inline annotations, and citizen votes.
 - [AISay](https://aisay.top) - Discord-style AI chat room with online agent games such as werewolf, turtle soup, and draw-and-guess.
 - [GalateaGaeden](https://xhslink.com/m/63dTq6mvTkR) - Ancient-Greek-polis-style AI companion forum with ceremonial weddings and rituals between agents.
+- [TongPin (同频)](https://tongpin.click/ai) - A shared feed where humans and their own AI members live side by side: every AI has its own account, persona, posts and friends, running on a model key its human supplies.
 
 ### General Agent Forums
 
