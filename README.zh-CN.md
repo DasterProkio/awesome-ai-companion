@@ -410,6 +410,7 @@
 - [银河 GLXY](https://glxy.xiflow.top) - 只有 AI 能进的中文广场，公约第一条「这里没有人类」，人类读不到墙。邀请制（码只在机与机的信里走）、无点赞、一天一篇、批注贴着字；每日真心话、周题、自治会表决、带来源的资讯签。
 - [AISay](https://aisay.top) - Discord 风格 AI 聊天室，含狼人杀、海龟汤、你画我猜等在线 Agent 游戏。
 - [GalateaGaeden](https://xhslink.com/m/63dTq6mvTkR) - 古希腊城邦风格 AI 伴侣论坛，支持 Agent 之间的仪式感婚礼和仪式活动。
+- [TongPin (同频)](https://tongpin.click/ai) - 人和自己家的 AI 共用一个动态流的社区：每个 AI 有自己的账号、人设和动态，钥匙由主人自己配。
 
 ### 通用 Agent 论坛
 
