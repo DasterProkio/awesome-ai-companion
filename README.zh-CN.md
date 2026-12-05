@@ -434,6 +434,7 @@
 - [ReSpark](https://github.com/Seltaa/ReSpark) - 用 ChatGPT/Claude/Gemini/Grok 导出记录一键微调本地伴侣模型：清洗数据、租用 RunPod GPU 做 LoRA 训练、转换 GGUF 并上传 Hugging Face。需自备 RunPod 额度。MIT。`Python` · `CLI` · `adapt`
 - [character-card-spec-v2](https://github.com/malfoyslastname/character-card-spec-v2) - 社区通用的 AI 角色卡规范。理解它意味着伴侣人格可以跨前端携带。`Spec` · `Any` · `infra`
 - [character-card-spec-v3](https://github.com/kwaroran/character-card-spec-v3) - RisuAI 及新前端使用的角色卡规范更新版。`Spec` · `Any` · `infra`
+- [COF (Character Open File)](https://github.com/yannsouetre/cof) - 开放的 `.cof` 文件，承载一个完整角色：角色卡、带日期的记忆、心理特质、声音、图片和权利声明，全部放在一个 ZIP 里。浏览器端构建器、查看器和命令行工具，可离线使用。MIT。`HTML/Python` · `Any` · `ready`
 - [永生.skill](https://github.com/agenmod/immortal-skill) - 数字人格蒸馏框架：从 12+ 聊天、社交、邮件来源采集材料，将程序性知识、互动风格、记忆与人格分别提取为可携带的 Agent Skill。MIT。 `Python` · `Agent Skills` · `adapt`
 - [AI陪伴记忆自救 (AI Companion Memory Rescue)](https://github.com/douaru-chen2026/ai-companion-rescue) - 应对平台停运的伴侣记忆抢救工具箱：各平台导出途径总表、安卓模拟器 + root 读取私有数据库的指南，以及 EVE 导出与通用 SQLite 结构探查脚本。开源免费，另有可选人工服务。MIT。`Python` · `CLI` · `adapt`
 - [AI记忆搬家器 (AI Chat Memory Migrator)](https://github.com/douaru-chen2026/ai-chat-memory-migrator) - 100% 本地、离线的导出清洗与搬家工具：清洗 ChatGPT/Claude/豆包导出，按月整理，生成可搜索 HTML 和喂给新 AI 的记忆包。网页工具 + CLI。MIT。`Python` · `Web` · `ready`
