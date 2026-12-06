@@ -59,6 +59,7 @@
 - [Orbis](https://github.com/AZHi-xinxin/Orbis) - RikkaHub 陪伴向衍生版：本地后花园（日记、信件、心愿），可导入 TXT/Markdown、让 AI 按章节读书并留批注的藏书阁，由独立 DM 模型主持的海龟汤，以及多 AI 群聊。`Kotlin` · `Android` · `ready`
 - [Operit](https://github.com/AAswordman/Operit) - Android Agent 应用，含工具调用、工作流自动化、记忆、角色卡、语音、本地 MNN/llama.cpp 模型和内置 Ubuntu 24 环境。`Kotlin` · `Android` · `ready`
 - [Aura (奥拉)](https://github.com/gqy20/Aura) - Android AI 陪伴 App：跨会话长期记忆、情绪状态机、随相处加深的关系模型、图片理解、Health Connect 数据、MCP，可选本地 Qwen 推理。 `Kotlin` · `Android` · `ready`
+- [伴语 Banyu](https://github.com/Mini30933/Banyu) - 聊天优先的安卓 AI 伴侣：角色扮演对话+长期记忆，角色还能通过无障碍、Shizuku 或 ADB 无线调试替你操作手机。自带 API，支持 DeepSeek 记录导入。`Kotlin` · `Android` · `ready`。
 - [Scowld](https://github.com/apoorvdarshan/scowld) - 原生 iOS 语音伴侣：VRM 动画角色、语音与文字聊天、本地对话历史、设备端唤醒检测，AI/STT/TTS 均自备密钥，密钥保存在 iOS 钥匙串。MIT。 `Swift` · `iOS` · `ready`
 - [YSClaude](https://github.com/winter-bit-cry/YSClaude) - 仿 Claude 官方风格的 Android 客户端 (Expo/React Native)，扩展为陪伴工作台：SQLite 记忆、工具调用、MCP、阅读、音乐、专注、日报和 Kotlin 原生模块。 `TypeScript` · `Android` · `adapt`
 - [Polaris](https://github.com/Aevella/polaris-local-first) - 本地优先 AI 工作空间，面向长期会话、协作者身份、资料卡片、工具调用和可追溯项目上下文。`TypeScript` · `Cross-platform` · `adapt`
