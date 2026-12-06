@@ -171,6 +171,7 @@
 - [nocturne_memory](https://github.com/Dataojitori/nocturne_memory) - 可回滚、可视化的 MCP 长期记忆服务器：图状结构化记忆替代向量 RAG，跨模型跨会话通用，可直接替换 OpenClaw 记忆。MIT。`Python` · `Self-host` · `infra`
 - [Horon](https://github.com/Dataojitori/horon) - 给 CLI Agent 的本地 SQLite 记忆：笔记可回滚，从读取顺序学习关联，并通过宿主钩子约束工具调用。云端同步可选。Apache-2.0 附署名条款。 `Python/JavaScript` · `Self-host` · `infra`
 - [imprint-memory](https://github.com/Qizhan7/imprint-memory) - 本地优先记忆层：通过 Claude Code hook、claude.ai 扩展和 Telegram 适配器自动捕获每轮对话，支持 BM25+语义混合召回。 `Python` · `Self-host` · `infra`
+- [ColdMemory](https://github.com/ColdStack-dev/coldstack) - 本地优先 MCP 记忆层，纯 Python 标准库零依赖，支持 Markdown、LLM Wiki 与会话索引、实时 file:line 引用、键控决策账本和 rm 即时遗忘。Apache-2.0。 `Python` · `Self-host` · `infra`
 - [astrbot_plugin_livingmemory](https://github.com/lxfight-s-Astrbot-Plugins/astrbot_plugin_livingmemory) - AstrBot 长期记忆插件，记忆有动态生命周期。`Python` · `AstrBot` · `ready`
 - [astrbot_plugin_self_learning](https://github.com/NickCharlie/astrbot_plugin_self_learning) - AstrBot 自主学习插件：学习对话风格、理解群组黑话、管理好感度、人格自适应演化。`Python` · `AstrBot` · `ready`
 - [rolling-memory](https://github.com/zyy0463/rolling-memory) - 专治有限滑窗失忆的两层滚动记忆：滑动指纹检测、近期待办增量销项与远期骨架淘汰，支持对话与总结双上游解耦与本地代理接入。`JavaScript` · `Any` · `infra`。
