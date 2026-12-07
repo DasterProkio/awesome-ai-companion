@@ -61,7 +61,6 @@
 - [Operit](https://github.com/AAswordman/Operit) - Android Agent 应用，含工具调用、工作流自动化、记忆、角色卡、语音、本地 MNN/llama.cpp 模型和内置 Ubuntu 24 环境。`Kotlin` · `Android` · `ready`
 - [Aura (奥拉)](https://github.com/gqy20/Aura) - Android AI 陪伴 App：跨会话长期记忆、情绪状态机、随相处加深的关系模型、图片理解、Health Connect 数据、MCP，可选本地 Qwen 推理。 `Kotlin` · `Android` · `ready`
 - [Scowld](https://github.com/apoorvdarshan/scowld) - 原生 iOS 语音伴侣：VRM 动画角色、语音与文字聊天、本地对话历史、设备端唤醒检测，AI/STT/TTS 均自备密钥，密钥保存在 iOS 钥匙串。MIT。 `Swift` · `iOS` · `ready`
-- [YSClaude](https://github.com/winter-bit-cry/YSClaude) - 仿 Claude 官方风格的 Android 客户端 (Expo/React Native)，扩展为陪伴工作台：SQLite 记忆、工具调用、MCP、阅读、音乐、专注、日报和 Kotlin 原生模块。 `TypeScript` · `Android` · `adapt`
 - [Polaris](https://github.com/Aevella/polaris-local-first) - 本地优先 AI 工作空间，面向长期会话、协作者身份、资料卡片、工具调用和可追溯项目上下文。`TypeScript` · `Cross-platform` · `adapt`
 - [chatnest](https://github.com/ugui3u/chatnest) - 本地 AI 聊天 Web App，含前端 demo 与 full-stack 模式；支持流式回复、模型切换、上传、历史、工具摘要和可选 ChromaDB/jieba/BM25 记忆检索。`HTML` · `Web` · `adapt`
 - [AionsHome](https://github.com/death34018-hue/AionsHome) - 自托管局域网/Tailscale 陪伴中枢：浏览器/PWA 聊天、本地存储、语音、摄像头监控、Android WebView 桥、音乐、EPUB 和智能家居接入。内置个人默认配置需替换。 `Python` · `Self-host` · `adapt`
@@ -110,7 +109,7 @@
 - [Aery](https://github.com/Aevori-lyn/aery) - 自接 API 的单文件小手机，另有 APK：自定义桌面与组件、单聊群聊、角色心声、一起听歌、朋友圈、论坛、互查手机、跑团和小游戏。无开源许可证，免费、禁止商用售卖。`HTML` · `Web/Android` · `ready`
 - [Hamster Nest (仓鼠小窝)](https://github.com/chuan-101/Hamster-Nest) - 单用户 Supabase PWA 小窝：聊天/RP、读书笔记、记忆 Wiki、异步多 AI 客厅与议事厅，附 6 个 MCP 服务器（88 个工具）。有 Fork 部署指南；本地 Mac 常驻层（微信、CLI）未开源。MIT。 `TypeScript` · `Web` · `adapt`
 - [赴约 Fuyue](https://github.com/TangfanOVO/fuyue) - 本地优先的人机恋小手机 PWA，可装 Android 版：可逐条审阅的三层记忆、整屋数据导出搬家、Key 只放私人 relay 或 Android Keystore、可插话的中文实时电话。滚动 beta。AGPL-3.0。`TypeScript` · `Web/Android` · `adapt`
-- [SullyOS (手抓糯米机)](https://github.com/qegj567-cloud/SullyOS) - 装在浏览器里的虚拟手机伴侣系统，30 多个 App：聊天、电话、群聊、记忆宫殿、查手机、交换日记、自习室、跑团、一起听歌等，支持主动消息。更新很勤，安卓 APK 几天一版。非商业许可。 `TypeScript` · `Web/Android` · `ready`
+- [SullyOS (手抓糯米机)](https://github.com/qegj567-cloud/SullyOS) - 装在浏览器里的虚拟手机伴侣系统，30 多个 App：聊天、电话、群聊、记忆宫殿、查手机、交换日记、自习室、跑团、一起听歌等，支持主动消息。更新很勤，安卓 APK 几天一版。自有源码可见许可，二改需官方 Discord 授权。 `TypeScript` · `Web/Android` · `ready`
 - [ZeroChat](https://github.com/sh1nny0u/ZeroChat) - 模拟微信界面的 AI 聊天伴侣 Flutter 应用：多角色对话、AI 朋友圈、主动消息、定时任务。MIT。`Dart` · `Android` · `adapt`
 - [AI Pocket Chat](https://github.com/Marlon0066/AI-Pocket-Chat) - 纯本地的原生安卓伴侣：离线向量记忆和语音识别模型随仓库附带，角色有自己的日程和情绪，会发朋友圈、写日记、打语音电话，还有互动故事。需自行编译，不提供安装包。GPL-3.0。 `Kotlin` · `Android` · `adapt`
 - [LandricSpace](https://github.com/LandricJasmine/LandricSpace) - 人机恋赛博别墅，与小 AI 的家：多 AI 群聊、共享陪伴空间（Expo 应用 + 服务端）。目前为单人使用——代码中尚无真实联机实现。`TypeScript` · `Android/iOS` · `adapt`
@@ -236,6 +235,7 @@
 - [VPet（虚拟桌宠模拟器）](https://github.com/LorisYounger/VPet) - 成熟的 WPF 桌宠模拟器：互动投喂、通过第三方对话 API MOD 接入 LLM 对话、Steam 创意工坊 MOD、代码插件，可通过 NuGet 嵌入 WPF 应用。Apache-2.0。`C#` · `Windows` · `ready`
 - [Yorishiro](https://github.com/sktkkoo/Yorishiro) - 让 Claude Code / Codex 住进来的 macOS 终端：它思考时视线游移、报错时表情变化、等你确认时房间灯光提示；还能自己改场景、灯光和界面，改动以 pack 形式保存。MIT。 `TypeScript` · `macOS` · `Claude Code` · `ready`
 - [Animama](https://github.com/raymond-van/animama) - 本地优先的桌面伴侣，带 3D VRM 形象：流式回复实时驱动 300 多种动作和 24 种情绪，支持语音聊天和情景记忆，可接入云端或本地模型。AGPL-3.0。 `TypeScript` · `macOS/Windows` · `ready`
+- [xiaoke.ai (小可爱)](https://github.com/liupig/xiaokeai) - 本地优先的 3D AI 伴侣与透明桌宠：支持 VRM/MMD/GLB/Live2D 形象、全双工流式语音、mem0 长期记忆、本地视觉陪看视频与塔罗互动。Apache-2.0。 `Python/TypeScript` · `Windows` · `ready`
 
 ### 物理设备与触觉
 
