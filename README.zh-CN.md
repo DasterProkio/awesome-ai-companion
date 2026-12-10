@@ -89,6 +89,7 @@
 - [GranCyan](https://github.com/KardKuro/GranCyan-open) - 本地优先的 AI 陪伴客户端：Electron 桌面 exe + 安卓 APK 前端；接自己的 API key 或本机已登录的 Claude/Codex/Gemini 官方 CLI，含向量记忆、日记、梦、共读、TTS、偷看屏幕。AGPL-3.0。`JavaScript` · `Windows/Android` · `ready`
 - [Synthetic Heart](https://github.com/XargonWan/Synthetic_Heart) - 自托管人格框架：身份和记忆存在数据库而不是单次会话里，同一个伴侣能跟着你出现在 Discord、Telegram 和网页端；插件化，对内对外都是 OpenAI 兼容接口。GPL-3.0 附加条款。 `Python` · `Self-host` · `adapt`
 - [Daemonkey (守护猴)](https://github.com/Vaan21th/daemonkey-agent) - 装在自己电脑上的常驻伴侣：档案、日记和可检索记忆都存在本地，换模型也不丢；工作台只改你圈出的那段文档，还有定时任务和房间视图。仓库内附预编译 exe。AGPL-3.0。 `Python` · `Windows/macOS` · `verify`
+- [Keep](https://github.com/sanderstekworkplace-blip/STEK-Keep) - 本地优先的成人向角色扮演与陪伴应用，支持 Windows 和 Android：设备端加密保险库，自带模型服务商或本机模型服务器，对话可分支。18+。AGPL-3.0。`Dart` · `Windows/Android` · `ready`
 
 ---
 
