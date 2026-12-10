@@ -231,6 +231,7 @@ Projects that give a companion voice, visual presence, or a physical channel.
 - [VPet (虚拟桌宠模拟器)](https://github.com/LorisYounger/VPet) - Mature WPF desktop pet simulator: interactions and feeding, LLM chat via third-party talk-API mods, Steam Workshop mods, code plugins, and NuGet embedding for WPF apps. Apache-2.0. `C#` · `Windows` · `ready`.
 - [Yorishiro](https://github.com/sktkkoo/Yorishiro) - macOS terminal that hosts Claude Code or Codex as a resident character: its face and room lighting react to thinking, errors and approvals, and it can restyle scenes and UI via packs. MIT. `TypeScript` · `macOS` · `Claude Code` · `ready`.
 - [Animama](https://github.com/raymond-van/animama) - Local-first desktop companion with a 3D VRM avatar: streamed replies drive 300+ gestures and 24 emotions, with voice chat, episodic memory, and cloud or local models. AGPL-3.0. `TypeScript` · `macOS/Windows` · `ready`.
+- [YUI](https://github.com/yw0nam/YUI) - VRM desktop companion for macOS and Windows that gives your own agent (OpenClaw, Hermes Agent, or any OpenAI-compatible model) a body, voice, and presence. PolyForm NC 1.0.0. `TypeScript/Rust` · `macOS/Windows` · `ready`.
 - [xiaoke.ai (小可爱)](https://github.com/liupig/xiaokeai) - Local-first 3D AI companion and transparent desktop pet: VRM/MMD/GLB/Live2D avatars, full-duplex voice chat, mem0 memory, local vision for watching videos together, and tarot. Apache-2.0. `Python/TypeScript` · `Windows` · `ready`.
 
 ### Physical Devices & Touch
