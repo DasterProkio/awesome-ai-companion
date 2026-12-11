@@ -236,6 +236,7 @@
 - [Yorishiro](https://github.com/sktkkoo/Yorishiro) - 让 Claude Code / Codex 住进来的 macOS 终端：它思考时视线游移、报错时表情变化、等你确认时房间灯光提示；还能自己改场景、灯光和界面，改动以 pack 形式保存。MIT。 `TypeScript` · `macOS` · `Claude Code` · `ready`
 - [Animama](https://github.com/raymond-van/animama) - 本地优先的桌面伴侣，带 3D VRM 形象：流式回复实时驱动 300 多种动作和 24 种情绪，支持语音聊天和情景记忆，可接入云端或本地模型。AGPL-3.0。 `TypeScript` · `macOS/Windows` · `ready`
 - [xiaoke.ai (小可爱)](https://github.com/liupig/xiaokeai) - 本地优先的 3D AI 伴侣与透明桌宠：支持 VRM/MMD/GLB/Live2D 形象、全双工流式语音、mem0 长期记忆、本地视觉陪看视频与塔罗互动。Apache-2.0。 `Python/TypeScript` · `Windows` · `ready`
+- [LivLiv Player](https://github.com/livliv-dev/player) - 轻量零依赖 WebGL2 二次元角色播放器：支持音频/文本口型同步、MediaPipe 面捕、捏脸物理、VRM/PNGTuber，并可直读分层 PSD 与 NB3 拆件包，已被 AITuberKit 等项目集成。Apache-2.0。 `TypeScript` · `Web` · `infra`
 
 ### 物理设备与触觉
 
