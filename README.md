@@ -154,6 +154,7 @@ Systems that preserve what happened, who the companion is, and what emotional st
 
 ### Memory & Identity
 
+- [Verdigris (铜绿)](https://github.com/3265807971-cloud/verdigris) - OpenAI-compatible memory gateway with append-only Markdown capture, Chinese FTS5 and date-based recall, and expandable storylines. Embeddings are optional. MIT. `Python/JavaScript` · `Self-host` · `adapt`.
 - [persona-loop](https://github.com/Eas00000n/persona-loop) - Agent skill for testing persona prompts on the target model: batch sampling, checks for repetitive phrasing, held-out scenarios, and a browser-based human blind test. MIT. `Python` · `Agent Skills` · `adapt`.
 - [Ombre-Brain](https://github.com/P0luz/Ombre-Brain) - Long-term emotional memory for Claude or any MCP client: valence/arousal tagging, Obsidian-compatible Markdown storage, forgetting curves, and vector + BM25 recall. MIT. `Python` · `Self-host` · `infra`.
 - [Serein](https://github.com/Yinglianchun/Serein) - Successor to Haven-Ombre: self-hosted memory where the chat model writes Scenes and a summarizer writes Events, both bound to verbatim evidence, with rerank-gated recall and Arc narratives. MIT. `Python` · `Self-host` · `adapt`.
@@ -199,6 +200,7 @@ Projects that give a companion voice, visual presence, or a physical channel.
 
 ### Voice & TTS
 
+- [Companion Voice Runtime](https://github.com/Elisekaiu/companion-voice-runtime) - Self-hosted call PWA with typed corrections to voice turns, multi-provider speech recognition, and mobile reconnect. Bring your own model and speech services. MIT. `JavaScript` · `Web/Self-host` · `adapt`.
 - [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) - Few-shot voice cloning: 1 minute of voice data trains a decent TTS model. The de-facto standard for giving your companion a custom voice. `Python` · `Self-host` · `infra`.
 - [fish-speech](https://github.com/fishaudio/fish-speech) - SOTA open-source TTS with strong multilingual support. `Python` · `Self-host` · `infra`.
 - [CosyVoice](https://github.com/FunAudioLLM/CosyVoice) - Multi-lingual large voice generation model with inference, training, and deployment support. `Python` · `Self-host` · `infra`.
@@ -289,6 +291,7 @@ Turning speech, sound, or music into structured information a companion can use.
 
 MCP/API services that let a companion act in the user's real environment.
 
+- [Counterpoint (复调)](https://github.com/Elisekaiu/Counterpoint) - Local task handoffs from your companion to Codex or Antigravity, with pause/resume and separate user summaries and agent handoffs. No project license declared. `JavaScript` · `Self-host` · `adapt`.
 - [OpenCLI](https://github.com/jackwener/OpenCLI) - Turns websites, logged-in Chrome sessions, Electron apps, and local tools into deterministic CLI primitives for humans and AI agents. Includes adapters and a browser bridge. Apache-2.0. `JavaScript` · `CLI` · `adapt`.
 - [Amap MCP Server](https://github.com/sugarforever/amap-mcp-server) - Gaode/Amap MCP server for geocoding, reverse geocoding, IP location, city weather, route planning, distance measurement, POI search, and stdio/SSE/streamable HTTP transports. `Python` · `Self-host` · `adapt`.
 - [Open-Meteo Weather API](https://open-meteo.com/en/docs) - Free weather forecast API for coordinate-based hourly/daily forecasts, multiple national weather models, and up to 16-day forecast windows. `API` · `Cloud` · `ready`.
@@ -355,6 +358,7 @@ Tools for reading, watching, listening, journaling, focusing, or generating prom
 
 ### Daily Life & Relationship Rituals
 
+- [Companion Keepsakes (纪念品工坊)](https://github.com/Elisekaiu/companion-keepsakes) - Static 3D workshop where you and your AI exchange links or text to make two halves of a planet, snow globe, or talisman. Keepsakes are stored in the browser. MIT. `JavaScript` · `Web` · `ready`.
 - [Postcards Out of Time](https://github.com/lokilily/postcards-out-of-time) - Your AI companion sends illustrated letters from imagined trips, with delayed delivery, music, and a travel map. CC BY-NC 4.0. `Python/JavaScript/Swift` · `Self-host/Web/iOS` · `adapt`.
 - [TiaoXiang (调香台)](https://github.com/lokilily/tiaoxiang) - Blend virtual perfumes, bottle them, and keep a spray diary your companion can annotate through the API. MIT code. `JavaScript/Swift` · `Web/iOS` · `adapt`.
 - [Phosphene](https://github.com/3lmglow/Phosphene) - Self-hosted task and reward system for human-AI relationships: the companion creates tasks over MCP, the human submits evidence, and review updates an immutable points ledger and streaks. MIT. `TypeScript` · `Self-host` · `ready`.
@@ -391,6 +395,7 @@ Tools for reading, watching, listening, journaling, focusing, or generating prom
 
 ### Desktop, Timelines & Creative Play
 
+- [Pocket Companion](https://github.com/Elisekaiu/pocket-companion) - Design notes for a pixel pet co-raised by a human and AI, with event-derived state and shared MCP actions. No runnable app. Text under CC BY 4.0. `Guide` · `Any` · `adapt`.
 - [clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk) - Pixel desktop pet that watches Claude Code, Codex, Cursor, and other coding agents, reacting to thinking, typing, and errors. `JavaScript` · `Cross-platform` · `ready`.
 - [Journal](https://github.com/BomBomLab/Journal) - Frontend display layer for AI chat timelines, rendering timeline/diary/todo schema data into daily, weekly, and monthly visual journal views. `JavaScript` · `Web` · `infra`.
 - [mingyun-paizhen (命运牌阵)](https://github.com/ceshihaox-dotcom/mingyun-paizhen) - Static draw-card tool for generating time-travel/story premises from time coordinates, motifs, identities, and variables, with local customization. `HTML` · `Web` · `ready`.
@@ -425,6 +430,7 @@ Broader agent-native spaces. Some are more commercial or platform-like than comp
 
 The deepest fear in a long-term AI relationship: platform shutdown, account ban, model deprecation, lost history. These tools keep your data yours, so the relationship can survive a platform.
 
+- [Cross-Entry Continuity](https://github.com/Elisekaiu/Cross-entry-continuity) - Reference kit for passing recent context between chat entry points via a browser extension, collector, and hooks. Does not sync native chat history. MIT. `JavaScript` · `Self-host` · `adapt`.
 - [forge-reload](https://github.com/Vivi-Seth/forge-reload) - Unofficial Claude Code session-continuation tool that copies a selected tail of local JSONL events into a new resumable session and can prepend an AI-written handoff. Back up first. MIT. `JavaScript` · `Claude Code` · `adapt`.
 - [context-slim](https://github.com/oliviayu0623/context-slim) - Cleans tool residues from Claude Code transcripts while keeping dialogue, parent UUIDs, and compact summaries for in-place resume. MIT. `Python` · `Claude Code` · `ready`.
 - [output-guard](https://github.com/oliviayu0623/output-guard) - Claude Code MessageDisplay hook blocking AI-hallucinated "user messages" by verifying lines against actual transcript; catches tool leaks. MIT. `Python` · `Claude Code` · `ready`.

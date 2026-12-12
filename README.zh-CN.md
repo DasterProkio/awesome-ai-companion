@@ -158,6 +158,7 @@
 
 ### 记忆与身份
 
+- [Verdigris (铜绿)](https://github.com/3265807971-cloud/verdigris) - OpenAI 兼容记忆网关：只追加写入 Markdown 卡片，支持中文 FTS5、按日期召回与按需展开故事线。向量可选。MIT。 `Python/JavaScript` · `Self-host` · `adapt`
 - [persona-loop](https://github.com/Eas00000n/persona-loop) - 用目标模型迭代评测人设提示词的 Agent Skill：批量采样、检查重复话术、留出场景验证，并提供网页真人盲测。MIT。 `Python` · `Agent Skills` · `adapt`
 - [Ombre-Brain](https://github.com/P0luz/Ombre-Brain) - 给 Claude 或任意 MCP 客户端的长期情绪记忆：效价/唤醒度打标、Obsidian 兼容 Markdown 存储、遗忘曲线、向量+BM25 召回和 Docker 部署。MIT。 `Python` · `Self-host` · `infra`
 - [Serein](https://github.com/Yinglianchun/Serein) - Haven-Ombre 的继任版：聊天模型主动写 Scene、摘要任务整理 Event，两者都绑定原话作证据；召回经重排把关，可串成 Arc 叙事卷。MIT。 `Python` · `Self-host` · `adapt`
@@ -203,6 +204,7 @@
 
 ### 语音与 TTS
 
+- [Companion Voice Runtime](https://github.com/Elisekaiu/companion-voice-runtime) - 自托管通话 PWA，支持打字修正刚才的语音话轮、多路语音识别和移动端重连。需自配模型及语音服务。MIT。 `JavaScript` · `Web/Self-host` · `adapt`
 - [GPT-SoVITS](https://github.com/RVC-Boss/GPT-SoVITS) - 少样本声音克隆：1 分钟语音数据就能训练不错的 TTS 模型。给伴侣定制声线的事实标准。`Python` · `Self-host` · `infra`
 - [fish-speech](https://github.com/fishaudio/fish-speech) - SOTA 开源 TTS，多语种支持强。`Python` · `Self-host` · `infra`
 - [CosyVoice](https://github.com/FunAudioLLM/CosyVoice) - 多语种大规模语音生成模型，含推理、训练、部署全套。`Python` · `Self-host` · `infra`
@@ -293,6 +295,7 @@
 
 让伴侣能通过 MCP/API 在用户真实环境中行动。
 
+- [Counterpoint (复调)](https://github.com/Elisekaiu/Counterpoint) - 本机交办工作台：让伴侣把任务交给 Codex 或 Antigravity，可暂停续做，分开给人看的摘要和给 Agent 的交接。未声明项目许可。 `JavaScript` · `Self-host` · `adapt`
 - [OpenCLI](https://github.com/jackwener/OpenCLI) - 把网站、已登录 Chrome 会话、Electron 应用和本地工具转成确定性 CLI 接口，供人类和 AI Agent 调用。内置 adapter、浏览器桥和 Claude Code/Cursor skills。Apache-2.0。 `JavaScript` · `CLI` · `adapt`
 - [高德地图 MCP Server](https://github.com/sugarforever/amap-mcp-server) - 高德地图 MCP Server，支持地理编码/逆地理编码、IP 定位、城市天气、路线规划、距离测量、POI 搜索，以及 stdio/SSE/streamable HTTP 传输。`Python` · `Self-host` · `adapt`
 - [Open-Meteo Weather API](https://open-meteo.com/en/docs) - 免 key 天气预报 API，可按经纬度查询小时/日预报、多国气象模型和最多 16 天预报，适合给伴侣做天气、出门和旅行判断。`API` · `Cloud` · `ready`
@@ -359,6 +362,7 @@
 
 ### 日常互动与关系仪式
 
+- [Companion Keepsakes (纪念品工坊)](https://github.com/Elisekaiu/companion-keepsakes) - 静态 3D 工坊：你和 AI 用链接或文字各做一半星球、雪花球或护身符，揭晓后保存在浏览器里。MIT。 `JavaScript` · `Web` · `ready`
 - [时间之外的明信片](https://github.com/lokilily/postcards-out-of-time) - 让 AI 伴侣从想象中的旅途寄来带插画和配乐的信，经过设定的时间才送达，拆信后可在地图上回看路线。CC BY-NC 4.0。 `Python/JavaScript/Swift` · `Self-host/Web/iOS` · `adapt`
 - [调香台](https://github.com/lokilily/tiaoxiang) - 虚拟调香游戏，可调配、封瓶并记录每次喷香，AI 伴侣可通过接口给记录留言。代码采用 MIT 许可。 `JavaScript/Swift` · `Web/iOS` · `adapt`
 - [Phosphene](https://github.com/3lmglow/Phosphene) - 面向人机关系的自托管任务与奖励系统：伴侣通过 MCP 创建任务，人类提交凭证，审核后更新不可变积分账本、连击和成就。MIT。 `TypeScript` · `Self-host` · `ready`
@@ -395,6 +399,7 @@
 
 ### 桌面、时间线与创作玩具
 
+- [Pocket Companion](https://github.com/Elisekaiu/pocket-companion) - 人与 AI 共养像素宠物的设计笔记：从事件推算状态，通过 MCP 共用照料操作。非可运行 App。文字采用 CC BY 4.0。 `Guide` · `Any` · `adapt`
 - [clawd-on-desk](https://github.com/rullerzhou-afk/clawd-on-desk) - 像素桌宠，实时观看 Claude Code、Codex、Cursor 等 coding agent，对思考、打字和错误做出反应。`JavaScript` · `Cross-platform` · `ready`
 - [Journal](https://github.com/BomBomLab/Journal) - AI 聊天时间线前端展示层，把 timeline/diary/todo schema 数据渲染成日/周/月手帐视图。`JavaScript` · `Web` · `infra`
 - [mingyun-paizhen (命运牌阵)](https://github.com/ceshihaox-dotcom/mingyun-paizhen) - 静态抽卡工具，用时空坐标、母题、身份、变数生成穿越/故事设定，并支持本地自定义。`HTML` · `Web` · `ready`
@@ -429,6 +434,7 @@
 
 长期人机关系最深的恐惧：平台关停、账号封禁、模型退役、记录丢失。这些工具让数据真正属于你，关系才能活得比平台久。
 
+- [Cross-Entry Continuity](https://github.com/Elisekaiu/Cross-entry-continuity) - 跨聊天入口交接近期上下文的参考实现，含浏览器扩展、收集服务与钩子。不做原生聊天记录同步。MIT。 `JavaScript` · `Self-host` · `adapt`
 - [forge-reload](https://github.com/Vivi-Seth/forge-reload) - 非官方 Claude Code 会话续接工具：截取本地 JSONL 中的近期事件生成可 resume 的新 session，重建 parent UUID 链，并可注入 AI 撰写的交接包。使用前务必备份。MIT。 `JavaScript` · `Claude Code` · `adapt`
 - [context-slim](https://github.com/oliviayu0623/context-slim) - 给 Claude Code 会话瘦身：只倒工具输出的渣，一句对话不动，同一 session 原地 resume。同一个窗自 2026-07-02 起 65 天没换过：用它之前 34 天压缩 65 次，用上之后再没压缩过；当日实测 213MB→55MB、上下文 68.7%→4.8%。MIT。`Python` · `Claude Code` · `ready`
 - [output-guard](https://github.com/oliviayu0623/output-guard) - 拦住 AI 自己伪造的「用户发言」：MessageDisplay hook 命中后去会话文件核对那句到底在不在，不在才拦，不误伤真话；顺带拦工具协议泄漏。MIT。`Python` · `Claude Code` · `ready`
