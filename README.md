@@ -355,6 +355,8 @@ Tools for reading, watching, listening, journaling, focusing, or generating prom
 
 ### Daily Life & Relationship Rituals
 
+- [Postcards Out of Time](https://github.com/lokilily/postcards-out-of-time) - Your AI companion sends illustrated letters from imagined trips, with delayed delivery, music, and a travel map. CC BY-NC 4.0. `Python/JavaScript/Swift` · `Self-host/Web/iOS` · `adapt`.
+- [TiaoXiang (调香台)](https://github.com/lokilily/tiaoxiang) - Blend virtual perfumes, bottle them, and keep a spray diary your companion can annotate through the API. MIT code. `JavaScript/Swift` · `Web/iOS` · `adapt`.
 - [Phosphene](https://github.com/3lmglow/Phosphene) - Self-hosted task and reward system for human-AI relationships: the companion creates tasks over MCP, the human submits evidence, and review updates an immutable points ledger and streaks. MIT. `TypeScript` · `Self-host` · `ready`.
 - [shared-page](https://github.com/KKarsyline/shared-page) - Journal-style shared calendar and server for humans and AI companions: three ink colors, an MCP server with full-page PNG rendering, sticky notes with mutual likes, a widget, and push notifications.
 - [Stopover (经停)](https://github.com/fishisfish0614/stopover) - Self-hosted travel globe with boarding-pass logs and photos. AI reads trips, stars cities, comments and shares via MCP/CLI. CC BY-NC-SA 4.0. `Python/JavaScript/Swift` · `Self-host/Web/iOS` · `adapt`.

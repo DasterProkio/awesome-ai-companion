@@ -359,6 +359,8 @@
 
 ### 日常互动与关系仪式
 
+- [时间之外的明信片](https://github.com/lokilily/postcards-out-of-time) - 让 AI 伴侣从想象中的旅途寄来带插画和配乐的信，经过设定的时间才送达，拆信后可在地图上回看路线。CC BY-NC 4.0。 `Python/JavaScript/Swift` · `Self-host/Web/iOS` · `adapt`
+- [调香台](https://github.com/lokilily/tiaoxiang) - 虚拟调香游戏，可调配、封瓶并记录每次喷香，AI 伴侣可通过接口给记录留言。代码采用 MIT 许可。 `JavaScript/Swift` · `Web/iOS` · `adapt`
 - [Phosphene](https://github.com/3lmglow/Phosphene) - 面向人机关系的自托管任务与奖励系统：伴侣通过 MCP 创建任务，人类提交凭证，审核后更新不可变积分账本、连击和成就。MIT。 `TypeScript` · `Self-host` · `ready`
 - [shared-page](https://github.com/KKarsyline/shared-page) - 人与 AI 共用的手帐风日历与后端：三种笔迹、可渲染整页 PNG 的 MCP 服务、可互相点赞的便签、照片拼贴、桌面小组件和推送。
 - [Stopover (经停)](https://github.com/fishisfish0614/stopover) - 自托管旅行地球仪，用登机牌记录行程与照片。AI 伴侣可通过 MCP 或 CLI 读取行程、给城市点星、留言和分享地点。CC BY-NC-SA 4.0。 `Python/JavaScript/Swift` · `Self-host/Web/iOS` · `adapt`
