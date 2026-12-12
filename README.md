@@ -154,6 +154,7 @@ Systems that preserve what happened, who the companion is, and what emotional st
 
 ### Memory & Identity
 
+- [persona-loop](https://github.com/Eas00000n/persona-loop) - Agent skill for testing persona prompts on the target model: batch sampling, checks for repetitive phrasing, held-out scenarios, and a browser-based human blind test. MIT. `Python` · `Agent Skills` · `adapt`.
 - [Ombre-Brain](https://github.com/P0luz/Ombre-Brain) - Long-term emotional memory for Claude or any MCP client: valence/arousal tagging, Obsidian-compatible Markdown storage, forgetting curves, and vector + BM25 recall. MIT. `Python` · `Self-host` · `infra`.
 - [Serein](https://github.com/Yinglianchun/Serein) - Successor to Haven-Ombre: self-hosted memory where the chat model writes Scenes and a summarizer writes Events, both bound to verbatim evidence, with rerank-gated recall and Arc narratives. MIT. `Python` · `Self-host` · `adapt`.
 - [Kin Mind (Kin 的小脑瓜)](https://github.com/mycyg/kin-mind) - Memory, affect & desire OS for companions: source-backed events shape feelings. Quiet heartbeats allow journaling, exploring, or rest; emotions decay naturally. MIT. `Python` · `Self-host` · `infra`.
