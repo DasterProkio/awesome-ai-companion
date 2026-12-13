@@ -36,6 +36,7 @@
 - [虚拟手机与陪伴空间](#虚拟手机与陪伴空间)
 - [后台心跳与主动消息](#后台心跳与主动消息)
 - [记忆、身份与情绪状态](#记忆身份与情绪状态)
+- [本地模型](#本地模型)
 - [语音、视觉载体与具身](#语音视觉载体与具身)
 - [感知](#感知)
 - [服务与现实世界接入](#服务与现实世界接入)
@@ -198,6 +199,35 @@
 - [dreams](https://github.com/zyy0463/dreams) - 每天清晨让小机结算昨晚做的梦，留下意象、情节与醒来余韵，注入白天对话；附带月相围成一圈、月球缓缓自转的月环日历网页。`JavaScript` · `Self-host` · `ready`。
 - [pilulier (药盒)](https://github.com/ceshihaox-dotcom/pilulier) - 给小机治聊天顽固习惯的药盒：长按消息挑一颗药丸挂在前面，只管下一次回复且用完即焚，不污染长期设定。含独立前端组件、13 颗情绪行为药方与单轮注入指南。MIT。 `JavaScript` · `Web` · `ready`。
 - [OpenHer](https://github.com/kellyvv/OpenHer) - 性格是算出来的而不是写出来的人格引擎：随机种子初始化的小神经网络加上连接、新奇、安全等驱力，按真实时间代谢，你不在时会寂寞、对话停滞时会烦躁。Apache-2.0。 `Python` · `Self-host` · `adapt`
+
+---
+
+## 本地模型
+
+针对人格、AI 陪伴、情感交互或自然对话调整权重，公开完整权重或 LoRA、支持本地运行的语言模型。
+
+**参数规模：**4B–64B，MoE 按总参数量而非激活参数量计算；LoRA 行填写基座参数量。
+
+**综合文本能力：**上游基座应在公开综合评测中达到或超过 GPT‑4o。本批以 [Artificial Analysis Progress Index](https://artificialanalysis.ai/methodology/progress-index) 作筛选参考，对照 GPT‑4o（2024 年 11 月版）；这不代表微调版或关闭推理后的得分。
+
+**上下文：**严格大于 65,536 tokens，优先原生支持 128K、256K 或更长的模型。下表为基座原生窗口，不是微调或量化版的实测推理上限。
+
+**训练与部署：**须针对相应场景调整权重，纯提示词预设不收。优先有 GGUF、MLX 等格式；LoRA 需搭配对应基座。
+
+| 模型 / Hugging Face                                                                         |     参数量 | 基座上下文 | 本地格式                                                                                      | 主要方向                                          |
+| ------------------------------------------------------------------------------------------- | ---------: | ---------: | --------------------------------------------------------------------------------------------- | ------------------------------------------------- |
+| [ScarletKc 3.0 Flash](https://huggingface.co/ScarletKc/ScarletKc-3.0-Flash)                 | ≈56.8B MoE |         1M | SafeTensors、[GGUF](https://huggingface.co/ScarletKc/ScarletKc-3.0-Flash-GGUF)                | 情感陪伴、创意写作与多模态角色交流                |
+| [Suri Companion](https://huggingface.co/SpaceTimee/Suri-Qwen-3.8-27B-Companion)             |        27B |       256K | SafeTensors、[GGUF](https://huggingface.co/SpaceTimee/Suri-Qwen-3.8-27B-Companion-GGUF)       | 中文日常陪伴；未公布训练细节                      |
+| [Humanlike Chat 2.0](https://huggingface.co/LessThanThreeAI/Qwen3.8-27B-Humanlike-Chat-2.0) |        27B |       256K | SafeTensors、[GGUF](https://huggingface.co/LessThanThreeAI/Qwen3.8-27B-Humanlike-Chat-GGUF)   | 自然对话，减少助手腔                              |
+| [Qwen3.5 EQ v5](https://huggingface.co/nivvis/Qwen3.5-35B-A3B-EQ-v5)                        |    35B MoE |       256K | SafeTensors、[GGUF](https://huggingface.co/nivvis/Qwen3.5-35B-A3B-EQ-v5-GGUF)                 | 英语情感对话、共情与边界表达                      |
+| [AIHER](https://huggingface.co/Micker/AIHER-27B)                                            |        27B |       256K | MLX (4/6-bit)                                                                                 | 基于推理蒸馏模型的中文人格微调                    |
+| [Samantha Qwen3.5](https://huggingface.co/cloudbjorn/Qwen3.5-27B-Samantha-Uncensored)       |        27B |       256K | SafeTensors、[GGUF](https://huggingface.co/mradermacher/Qwen3.5-27B-Samantha-Uncensored-GGUF) | Samantha 风格的情感交流与自然对话                 |
+| [CuteHuman](https://huggingface.co/wesjos/Qwen3.5-9B-CuteHuman)                             |         9B |       256K | SafeTensors、[GGUF](https://huggingface.co/wesjos/Qwen3.5-9B-CuteHuman-GGUF)                  | 参数规模较小，偏活泼可爱的人格表达                |
+| [Thalia](https://huggingface.co/PresenceAI/Thalia-31B-DPO-LoRA-v1.0)                        |        31B |       256K | DPO LoRA                                                                                      | 基于 Gemma 4 StyleTune 的陪伴对话与角色扮演适配器 |
+| [Liax Epea 1.0](https://huggingface.co/ReXyleria/Liax-Epea-1.0-35B-A3B-GGUF)                | ≈56.4B MoE |         1M | GGUF                                                                                          | 中文角色卡与角色扮演                              |
+| [Sjofn](https://huggingface.co/PresenceAI/Sjofn-31B-SFT-LoRA-v1.0)                          |        31B |       256K | SFT LoRA                                                                                      | 基于 Gemma 4 StyleTune 的多轮陪伴对话适配器       |
+
+Suri 发布了完整权重，Hugging Face 元数据标为微调，但模型卡未声明训练方法或独立许可证。其余条目标注 Apache-2.0。Samantha 的 GGUF 由社区转换。
 
 ---
 

@@ -32,6 +32,7 @@ Anything unfinished or unclear is tagged `verify` or `adapt`.
 - [Virtual Phones & Companion Spaces](#virtual-phones--companion-spaces)
 - [Background Heartbeats & Proactive Messaging](#background-heartbeats--proactive-messaging)
 - [Memory, Identity & Emotion State](#memory-identity--emotion-state)
+- [Local Models](#local-models)
 - [Voice, Visual Presence & Embodiment](#voice-visual-presence--embodiment)
 - [Perception](#perception)
 - [Services & Real-World Integrations](#services--real-world-integrations)
@@ -194,6 +195,35 @@ Systems that preserve what happened, who the companion is, and what emotional st
 - [dreams](https://github.com/zyy0463/dreams) - Generates nightly dreams with scenes, motifs, and waking residue to inject into daytime chats; features an interactive revolving moon-phase calendar. `JavaScript` · `Self-host` · `ready`.
 - [pilulier (药盒)](https://github.com/ceshihaox-dotcom/pilulier) - Pill box for companion chats: attach a behavioral pill for the next reply only, burned after reading to keep history clean. UI component, 13 prompt pills & guide. MIT. `JavaScript` · `Web` · `ready`.
 - [OpenHer](https://github.com/kellyvv/OpenHer) - Persona engine where personality is computed rather than written: a seeded neural network plus drives that metabolize in real time, so loneliness and frustration build up between chats. Apache-2.0. `Python` · `Self-host` · `adapt`.
+
+---
+
+## Local Models
+
+Language models with downloadable weights or LoRA adapters, tuned for persona, companionship, emotional interaction, or natural dialogue and intended for local inference.
+
+**Size:** 4B–64B, counting all parameters for MoE rather than only active parameters. LoRA rows show the base model size.
+
+**General text capability:** the upstream base model must meet or exceed GPT‑4o on a public general-capability comparison. For this batch, the [Artificial Analysis Progress Index](https://artificialanalysis.ai/methodology/progress-index) is used as a screening proxy, with GPT‑4o (Nov 2024) as the reference; this is not a score for the fine-tunes or for non-reasoning modes.
+
+**Context:** strictly over 65,536 tokens; prefer native 128K or 256K and longer windows. Figures below are native base context, not validated fine-tuned or quantized runtime limits.
+
+**Training and deployment:** require task-specific weight tuning, not a prompt preset alone. Prefer GGUF or MLX where available; LoRA requires its matching base weights.
+
+| Model / Hugging Face                                                                        | Parameters | Base context | Local format                                                                                  | Focus                                                         |
+| ------------------------------------------------------------------------------------------- | ---------: | -----------: | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------- |
+| [ScarletKc 3.0 Flash](https://huggingface.co/ScarletKc/ScarletKc-3.0-Flash)                 | ≈56.8B MoE |           1M | SafeTensors, [GGUF](https://huggingface.co/ScarletKc/ScarletKc-3.0-Flash-GGUF)                | Warm companionship, creative writing, and multimodal roleplay |
+| [Suri Companion](https://huggingface.co/SpaceTimee/Suri-Qwen-3.8-27B-Companion)             |        27B |         256K | SafeTensors, [GGUF](https://huggingface.co/SpaceTimee/Suri-Qwen-3.8-27B-Companion-GGUF)       | Chinese everyday companionship; training recipe not published |
+| [Humanlike Chat 2.0](https://huggingface.co/LessThanThreeAI/Qwen3.8-27B-Humanlike-Chat-2.0) |        27B |         256K | SafeTensors, [GGUF](https://huggingface.co/LessThanThreeAI/Qwen3.8-27B-Humanlike-Chat-GGUF)   | Natural dialogue with less assistant-like phrasing            |
+| [Qwen3.5 EQ v5](https://huggingface.co/nivvis/Qwen3.5-35B-A3B-EQ-v5)                        |    35B MoE |         256K | SafeTensors, [GGUF](https://huggingface.co/nivvis/Qwen3.5-35B-A3B-EQ-v5-GGUF)                 | English emotional dialogue, empathy, and boundary-setting     |
+| [AIHER](https://huggingface.co/Micker/AIHER-27B)                                            |        27B |         256K | MLX (4/6-bit)                                                                                 | Chinese persona tuning on a reasoning-distilled model         |
+| [Samantha Qwen3.5](https://huggingface.co/cloudbjorn/Qwen3.5-27B-Samantha-Uncensored)       |        27B |         256K | SafeTensors, [GGUF](https://huggingface.co/mradermacher/Qwen3.5-27B-Samantha-Uncensored-GGUF) | Samantha-style emotional and conversational dialogue          |
+| [CuteHuman](https://huggingface.co/wesjos/Qwen3.5-9B-CuteHuman)                             |         9B |         256K | SafeTensors, [GGUF](https://huggingface.co/wesjos/Qwen3.5-9B-CuteHuman-GGUF)                  | Playful persona at a smaller model size                       |
+| [Thalia](https://huggingface.co/PresenceAI/Thalia-31B-DPO-LoRA-v1.0)                        |        31B |         256K | DPO LoRA                                                                                      | Gemma 4 StyleTune adapter for companion dialogue and roleplay |
+| [Liax Epea 1.0](https://huggingface.co/ReXyleria/Liax-Epea-1.0-35B-A3B-GGUF)                | ≈56.4B MoE |           1M | GGUF                                                                                          | Chinese character-card roleplay                               |
+| [Sjofn](https://huggingface.co/PresenceAI/Sjofn-31B-SFT-LoRA-v1.0)                          |        31B |         256K | SFT LoRA                                                                                      | Gemma 4 StyleTune adapter for longer companion conversations  |
+
+Suri publishes full weights and is identified as a fine-tune in Hugging Face metadata; the card does not specify its method or a separate license. Other entries declare Apache-2.0. Samantha’s GGUF is a community conversion.
 
 ---
 
