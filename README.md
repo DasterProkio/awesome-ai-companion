@@ -89,6 +89,8 @@ Chat clients, local workspaces, and web apps for day-to-day interaction with a c
 
 ---
 
+- [next-vibe](https://github.com/techfreaque/next-vibe) - Self-hostable multi-model AI companion workspace with Cortex long-term memory, custom skills, voice, and uncensored models. MIT/GPL-3.0. `TypeScript` · `Self-host` · `ready`.
+
 ## Virtual Phones & Companion Spaces
 
 Interfaces that give a companion a home-like space, phone-like surface, or persistent private environment beyond a plain chat window.
