@@ -145,6 +145,7 @@ Tools that let a companion stay awake in the background, receive messages, remem
 - [android-ai-push-tutorial](https://github.com/Ephemera1117/android-ai-push-tutorial) - Chinese guide for local scheduled push on Android without cloud servers: lets your companion send timed messages that survive background kills and manual app clearing. For RikkaHub forks and custom builds. `Guide` · `Android` · `adapt`.
 - [AIYIchat](https://github.com/BugWhispererChen/AIYIchat) - Self-hosted companion-service platform: multi-bot QQ/WeChat/web, metered quotas and plan orders, signup review; 5-tier memory with reflection, deterministic AI-tone gate, IM proactive back-off. MIT. `Python` · `Self-host` · `ready`.
 - [MochiBot](https://github.com/shikidmsh-rgb/mochibot) - Beginner-friendly 1:1 companion bot for Telegram or WeChat: setup script and admin panel, long-term memory, proactive check-ins, habit, todo and health tracking; bring your own API key. MIT. `Python` · `Self-host` · `ready`.
+- [kwant](https://github.com/alexsergivan/kwant) - Self-hosted team of AI bots in one Rust binary: per-bot memory, routines that message you first on Telegram, and approval for risky steps. AGPLv3. `Rust` · `Self-host` · `ready`.
 
 ---
 
