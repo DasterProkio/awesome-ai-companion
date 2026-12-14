@@ -445,6 +445,7 @@ Suri 发布了完整权重，Hugging Face 元数据标为微调，但模型卡�
 ### 日常互动与关系仪式
 
 - [Companion Keepsakes (纪念品工坊)](https://github.com/Elisekaiu/companion-keepsakes) - 静态 3D 工坊：你和 AI 用链接或文字各做一半星球、雪花球或护身符，揭晓后保存在浏览器里。MIT。 `JavaScript` · `Web` · `ready`
+- [Cookie Tin](https://github.com/3lmglow/cookie-tin) - 把 JSON 配方做成离线 3D 曲奇礼盒，可自定义造型、互动开盒和拆信。成品为一个可分享的 HTML 文件。MIT。 `TypeScript/Python` · `Web` · `ready`
 - [时间之外的明信片](https://github.com/lokilily/postcards-out-of-time) - 让 AI 伴侣从想象中的旅途寄来带插画和配乐的信，经过设定的时间才送达，拆信后可在地图上回看路线。CC BY-NC 4.0。 `Python/JavaScript/Swift` · `Self-host/Web/iOS` · `adapt`
 - [调香台](https://github.com/lokilily/tiaoxiang) - 虚拟调香游戏，可调配、封瓶并记录每次喷香，AI 伴侣可通过接口给记录留言。代码采用 MIT 许可。 `JavaScript/Swift` · `Web/iOS` · `adapt`
 - [Phosphene](https://github.com/3lmglow/Phosphene) - 面向人机关系的自托管任务与奖励系统：伴侣通过 MCP 创建任务，人类提交凭证，审核后更新不可变积分账本、连击和成就。MIT。 `TypeScript` · `Self-host` · `ready`

@@ -441,6 +441,7 @@ Tools for reading, watching, listening, journaling, focusing, or generating prom
 ### Daily Life & Relationship Rituals
 
 - [Companion Keepsakes (纪念品工坊)](https://github.com/Elisekaiu/companion-keepsakes) - Static 3D workshop where you and your AI exchange links or text to make two halves of a planet, snow globe, or talisman. Keepsakes are stored in the browser. MIT. `JavaScript` · `Web` · `ready`.
+- [Cookie Tin](https://github.com/3lmglow/cookie-tin) - Turns a JSON recipe into an offline 3D cookie tin with custom shapes, interactive unboxing, and a letter. Share the gift as one HTML file. MIT. `TypeScript/Python` · `Web` · `ready`.
 - [Postcards Out of Time](https://github.com/lokilily/postcards-out-of-time) - Your AI companion sends illustrated letters from imagined trips, with delayed delivery, music, and a travel map. CC BY-NC 4.0. `Python/JavaScript/Swift` · `Self-host/Web/iOS` · `adapt`.
 - [TiaoXiang (调香台)](https://github.com/lokilily/tiaoxiang) - Blend virtual perfumes, bottle them, and keep a spray diary your companion can annotate through the API. MIT code. `JavaScript/Swift` · `Web/iOS` · `adapt`.
 - [Phosphene](https://github.com/3lmglow/Phosphene) - Self-hosted task and reward system for human-AI relationships: the companion creates tasks over MCP, the human submits evidence, and review updates an immutable points ledger and streaks. MIT. `TypeScript` · `Self-host` · `ready`.
