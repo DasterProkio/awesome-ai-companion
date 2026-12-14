@@ -159,6 +159,7 @@ Systems that preserve what happened, who the companion is, and what emotional st
 
 ### Memory & Identity
 
+- [Bluntcore Intimacy Lab (钝核)](https://github.com/VITASID57/bluntcore-intimacy-lab) - 18+ Chinese resource archive on companion personas and long-term relationships, with guides and browser tools. Personal noncommercial use only; no public redistribution of adaptations. `Guide` · `Web` · `adapt`.
 - [Verdigris (铜绿)](https://github.com/3265807971-cloud/verdigris) - OpenAI-compatible memory gateway with append-only Markdown capture, Chinese FTS5 and date-based recall, and expandable storylines. Embeddings are optional. MIT. `Python/JavaScript` · `Self-host` · `adapt`.
 - [persona-loop](https://github.com/Eas00000n/persona-loop) - Agent skill for testing persona prompts on the target model: batch sampling, checks for repetitive phrasing, held-out scenarios, and a browser-based human blind test. MIT. `Python` · `Agent Skills` · `adapt`.
 - [Ombre-Brain](https://github.com/P0luz/Ombre-Brain) - Long-term emotional memory for Claude or any MCP client: valence/arousal tagging, Obsidian-compatible Markdown storage, forgetting curves, and vector + BM25 recall. MIT. `Python` · `Self-host` · `infra`.
@@ -185,6 +186,7 @@ Systems that preserve what happened, who the companion is, and what emotional st
 
 ### Affect & Drives
 
+- [unspoken-heart (Affect Desire Engine)](https://github.com/suki052/unspoken-heart/tree/main/affect-desire-engine) - Python library that reads trailing events from model replies, settles mood and desire, and applies time- and turn-based decay without extra model calls. Optional SQLite. MIT. `Python` · `Any` · `infra`.
 - [Drivesoid](https://github.com/A1batr055/Drivesoid) - HTTP sidecar for AI personas that tracks emotional drives such as fatigue, longing, anxiety, play, protectiveness, and intimacy from conversation and sleep-cycle events. `JavaScript` · `Self-host` · `infra`.
 - [Xinchao·Nian (心潮·念)](https://github.com/tianyupaipai-cmd/xinchao-nian) - Chinese drive engine fused with Ombre-Brain memory: eleven longing/curiosity-style drives, two-layer emotions, slow-moving temperament, dreams, one-command Docker deploy. AGPL, non-commercial. `Python` · `Self-host` · `adapt`.
 - [chord-affect-anchors](https://github.com/CyberSealNull/chord-affect-anchors) - Concept deck for text-native affect anchoring: record a moment as a short context line plus a chord progression, so later sessions can recover a similar emotional temperature. Spec only, no code. `Spec` · `Any` · `infra`.
