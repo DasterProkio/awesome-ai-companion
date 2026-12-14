@@ -37,6 +37,8 @@
 - [后台心跳与主动消息](#后台心跳与主动消息)
 - [记忆、身份与情绪状态](#记忆身份与情绪状态)
 - [本地模型](#本地模型)
+- [数据集](#数据集)
+- [评测基准](#评测基准)
 - [语音、视觉载体与具身](#语音视觉载体与具身)
 - [感知](#感知)
 - [服务与现实世界接入](#服务与现实世界接入)
@@ -228,6 +230,38 @@
 | [Sjofn](https://huggingface.co/PresenceAI/Sjofn-31B-SFT-LoRA-v1.0)                          |        31B |       256K | SFT LoRA                                                                                      | 基于 Gemma 4 StyleTune 的多轮陪伴对话适配器       |
 
 Suri 发布了完整权重，Hugging Face 元数据标为微调，但模型卡未声明训练方法或独立许可证。其余条目标注 Apache-2.0。Samantha 的 GGUF 由社区转换。
+
+---
+
+## 数据集
+
+用于人格微调、AI 陪伴、情感交互和长期关系建模的公开数据集。
+
+- [Samantha Data](https://huggingface.co/datasets/QuixiAI/samantha-data) - 用于陪伴模型训练的对话数据，侧重人格表达与人际交流。
+- [Hannah Datasets](https://huggingface.co/datasets/HannahTeam/Hannah-Datasets) - 面向 AI 伴侣的对话与人格对齐数据集。
+- [Gemma 4 Companion SFT Data](https://huggingface.co/datasets/TinmanLabSL/gemma4-companion-sft-data) - 面向陪伴语言模型的监督微调（SFT）数据。
+- [Buddy Chat](https://huggingface.co/datasets/ybashir/buddy-chat) - 用于微调本地语音伴侣语言模型的角色对话数据。
+- [SODA](https://huggingface.co/datasets/allenai/soda) - 百万级合成对话数据集，覆盖多种日常社交情境。
+- [Conversation Chronicles](https://github.com/conversation-chronicles/conversation-chronicles) - 跨会话对话数据集，涵盖不同的会话时间间隔和说话者关系。
+- [Role Playing Corpus](https://huggingface.co/datasets/wqzh/role-playing-corpus) - 用于训练角色语气与行为表现的角色扮演对话数据。
+- [SoulChatCorpus](https://modelscope.cn/datasets/YIRONGCHEN/SoulChatCorpus) - 聚焦共情与情绪支持的中文多轮对话数据集。
+
+---
+
+## 评测基准
+
+用于评估人格一致性、情商、长期记忆和 AI 陪伴行为的资源。
+
+- [INTIMA](https://huggingface.co/datasets/AI-companionship/INTIMA) - 评测模型在人机陪伴场景中的行为表现。
+- [EQ-Bench](https://github.com/EQ-bench/EQ-Bench) - 面向语言模型的一组情商评测。
+- [Spiral-Bench](https://github.com/sam-paech/spiral-bench) - 评测模型在多轮对话中的迎合与强化妄想倾向。
+- [InCharacter](https://github.com/Neph0s/InCharacter) - 通过心理访谈评测模型是否忠实呈现角色的人格特征。
+- [CharacterEval](https://github.com/morecry/CharacterEval) - 评测角色还原与角色扮演对话表现的中文基准。
+- [PersonaGym](https://personagym.com/) - 在不同情境中动态评测具有人设的语言智能体。
+- [LoCoMo](https://github.com/snap-research/locomo) - 评测模型对长跨度对话的记忆能力。
+- [LongMemEval](https://github.com/xiaowu0162/LongMemEval) - 评测聊天助手在长期互动中的记忆能力。
+- [PersonaMem-v2](https://github.com/bowen-upenn/PersonaMem-v2) - 评测模型从对话中推断用户隐含偏好并据此个性化回应的能力。
+- [Anthropic Sycophancy Evals](https://huggingface.co/datasets/Anthropic/model-written-evals/tree/main/sycophancy) - 用于评测语言模型迎合行为的数据集。
 
 ---
 

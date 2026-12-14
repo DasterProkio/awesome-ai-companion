@@ -33,6 +33,8 @@ Anything unfinished or unclear is tagged `verify` or `adapt`.
 - [Background Heartbeats & Proactive Messaging](#background-heartbeats--proactive-messaging)
 - [Memory, Identity & Emotion State](#memory-identity--emotion-state)
 - [Local Models](#local-models)
+- [Datasets](#datasets)
+- [Benchmarks](#benchmarks)
 - [Voice, Visual Presence & Embodiment](#voice-visual-presence--embodiment)
 - [Perception](#perception)
 - [Services & Real-World Integrations](#services--real-world-integrations)
@@ -224,6 +226,38 @@ Language models with downloadable weights or LoRA adapters, tuned for persona, c
 | [Sjofn](https://huggingface.co/PresenceAI/Sjofn-31B-SFT-LoRA-v1.0)                          |        31B |         256K | SFT LoRA                                                                                      | Gemma 4 StyleTune adapter for longer companion conversations  |
 
 Suri publishes full weights and is identified as a fine-tune in Hugging Face metadata; the card does not specify its method or a separate license. Other entries declare Apache-2.0. Samantha’s GGUF is a community conversion.
+
+---
+
+## Datasets
+
+Public datasets for persona fine-tuning, AI companionship, emotional interaction, and long-term relationship modeling.
+
+- [Samantha Data](https://huggingface.co/datasets/QuixiAI/samantha-data) - Companion dialogue training data focused on personality and interpersonal conversations.
+- [Hannah Datasets](https://huggingface.co/datasets/HannahTeam/Hannah-Datasets) - Conversation and persona-alignment datasets for AI companions.
+- [Gemma 4 Companion SFT Data](https://huggingface.co/datasets/TinmanLabSL/gemma4-companion-sft-data) - Supervised fine-tuning data for companion-oriented language models.
+- [Buddy Chat](https://huggingface.co/datasets/ybashir/buddy-chat) - Character dialogue data for fine-tuning the language model behind a local voice companion.
+- [SODA](https://huggingface.co/datasets/allenai/soda) - Million-scale synthetic dialogue dataset covering diverse everyday social interactions.
+- [Conversation Chronicles](https://github.com/conversation-chronicles/conversation-chronicles) - Multi-session dialogue dataset with time gaps and different relationships between speakers.
+- [Role Playing Corpus](https://huggingface.co/datasets/wqzh/role-playing-corpus) - Role-playing dialogues for training character voice and behavior.
+- [SoulChatCorpus](https://modelscope.cn/datasets/YIRONGCHEN/SoulChatCorpus) - Chinese multi-turn dialogues focused on empathy and emotional support.
+
+---
+
+## Benchmarks
+
+Evaluation resources for personality consistency, emotional intelligence, long-term memory, and AI companionship.
+
+- [INTIMA](https://huggingface.co/datasets/AI-companionship/INTIMA) - Benchmark for model behavior in human–AI companionship scenarios.
+- [EQ-Bench](https://github.com/EQ-bench/EQ-Bench) - A suite of emotional intelligence evaluations for language models.
+- [Spiral-Bench](https://github.com/sam-paech/spiral-bench) - Evaluates sycophancy and delusion reinforcement in multi-turn conversations.
+- [InCharacter](https://github.com/Neph0s/InCharacter) - Uses psychological interviews to assess fidelity to a character’s personality.
+- [CharacterEval](https://github.com/morecry/CharacterEval) - Chinese benchmark for character portrayal and role-playing dialogue.
+- [PersonaGym](https://personagym.com/) - Dynamically evaluates persona-based agents across scenarios.
+- [LoCoMo](https://github.com/snap-research/locomo) - Benchmark for very long-term conversational memory.
+- [LongMemEval](https://github.com/xiaowu0162/LongMemEval) - Evaluates long-term interactive memory in chat assistants.
+- [PersonaMem-v2](https://github.com/bowen-upenn/PersonaMem-v2) - Benchmark for inferring implicit user preferences and using them to personalize responses.
+- [Anthropic Sycophancy Evals](https://huggingface.co/datasets/Anthropic/model-written-evals/tree/main/sycophancy) - Evaluation datasets for sycophantic behavior in language models.
 
 ---
 
