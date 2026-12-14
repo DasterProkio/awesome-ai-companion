@@ -163,6 +163,7 @@
 
 ### 记忆与身份
 
+- [Bluntcore Intimacy Lab (钝核)](https://github.com/VITASID57/bluntcore-intimacy-lab) - 18+ 中文伴侣资料库，收录人格与长期关系教程及网页工具。仅限个人非商业使用，未经授权不得公开再分发二改版。 `Guide` · `Web` · `adapt`
 - [Verdigris (铜绿)](https://github.com/3265807971-cloud/verdigris) - OpenAI 兼容记忆网关：只追加写入 Markdown 卡片，支持中文 FTS5、按日期召回与按需展开故事线。向量可选。MIT。 `Python/JavaScript` · `Self-host` · `adapt`
 - [persona-loop](https://github.com/Eas00000n/persona-loop) - 用目标模型迭代评测人设提示词的 Agent Skill：批量采样、检查重复话术、留出场景验证，并提供网页真人盲测。MIT。 `Python` · `Agent Skills` · `adapt`
 - [Ombre-Brain](https://github.com/P0luz/Ombre-Brain) - 给 Claude 或任意 MCP 客户端的长期情绪记忆：效价/唤醒度打标、Obsidian 兼容 Markdown 存储、遗忘曲线、向量+BM25 召回和 Docker 部署。MIT。 `Python` · `Self-host` · `infra`
@@ -189,6 +190,7 @@
 
 ### 情绪与驱动
 
+- [unspoken-heart (Affect Desire Engine)](https://github.com/suki052/unspoken-heart/tree/main/affect-desire-engine) - Python 库，从模型回复末尾提取事件，结算情绪与欲望，并按时间和轮次回落；无需额外模型调用，可选 SQLite。MIT。 `Python` · `Any` · `infra`
 - [Drivesoid](https://github.com/A1batr055/Drivesoid) - AI 人格 HTTP sidecar，根据对话和睡眠周期事件追踪疲劳、思念、焦虑、玩心、保护欲、亲密等情绪驱动。`JavaScript` · `Self-host` · `infra`
 - [心潮·念 (Xinchao·Nian)](https://github.com/tianyupaipai-cmd/xinchao-nian) - 会惦记你的 AI 心智：心潮驱力引擎（想念、好奇、偏爱等 11 股）+ Ombre Brain 记忆库融合，两层情绪、慢变底色、做梦，Docker 一键部署。AGPL，非商业（含 OB 约束）。`Python` · `Self-host` · `adapt`
 - [chord-affect-anchors](https://github.com/CyberSealNull/chord-affect-anchors) - 文本原生情绪锚点概念稿：用一句语境加一组和弦进程记录当下情绪温度，便于后续会话恢复近似状态。纯规范，无可运行代码。 `Spec` · `Any` · `infra`
