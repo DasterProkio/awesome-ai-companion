@@ -237,6 +237,12 @@ Suri 发布了完整权重，Hugging Face 元数据标为微调，但模型卡�
 
 用于人格微调、AI 陪伴、情感交互和长期关系建模的公开数据集。
 
+**收录要求。** 相关性：直接服务于人格训练、AI 陪伴、情感交互、长期关系或反谄媚。可获取性：数据公开且可实际下载。数据来源：说明是真实采集、人工编写、模型合成，还是混合生成。
+
+**授权与隐私。** 许可证须明确，上游数据来源及授权可追溯；不收含有未经授权的私人聊天记录或敏感个人信息的数据集。
+
+**结构与训练价值。** 提供明确的数据格式、字段说明和样本，说明适用的训练任务，例如 SFT、DPO 或蒸馏。不收存在明显大规模重复、乱码或低质量内容的数据集。优先收录公开生成方法或处理流程的数据集。
+
 - [Samantha Data](https://huggingface.co/datasets/QuixiAI/samantha-data) - 用于陪伴模型训练的对话数据，侧重人格表达与人际交流。
 - [Hannah Datasets](https://huggingface.co/datasets/HannahTeam/Hannah-Datasets) - 面向 AI 伴侣的对话与人格对齐数据集。
 - [Gemma 4 Companion SFT Data](https://huggingface.co/datasets/TinmanLabSL/gemma4-companion-sft-data) - 面向陪伴语言模型的监督微调（SFT）数据。
@@ -251,6 +257,12 @@ Suri 发布了完整权重，Hugging Face 元数据标为微调，但模型卡�
 ## 评测基准
 
 用于评估人格一致性、情商、长期记忆和 AI 陪伴行为的资源。
+
+**收录要求。** 至少评估一项 AI 伴侣核心能力。公开评测方法、指标和评分逻辑，提供公开测试数据或可执行的测试框架，并给出足以让第三方独立复现的文档。
+
+**通用性、设计依据与授权。** 原则上支持不同模型或 AI 伴侣系统。说明评测测量的能力及设计依据，不能仅靠主观打分。明确测试数据和评测代码的使用条件。不收仅用于证明作者自家模型更强的评测。
+
+**重点评测维度：** 角色还原与人格一致性；共情与情商；长期对话记忆与关系延续；用户偏好推断与个性化；多轮对话中的反谄媚与避免强化妄想。
 
 - [INTIMA](https://huggingface.co/datasets/AI-companionship/INTIMA) - 评测模型在人机陪伴场景中的行为表现。
 - [EQ-Bench](https://github.com/EQ-bench/EQ-Bench) - 面向语言模型的一组情商评测。
