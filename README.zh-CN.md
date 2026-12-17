@@ -55,6 +55,7 @@
 
 用于日常聊天、工具调用、角色交互或长期协作的客户端、工作空间和网页应用。
 
+- [CompanionChatUI](https://github.com/Janiecc/CompanionChatUI-Release) - iMessage 风格的 SwiftUI 伴侣聊天示例，支持贴纸、图片和本地模拟回复，不含模型后端。源码限非商业使用，专有动效二进制可选。 `Swift` · `iOS 26+` · `adapt`
 - [RikkaHub](https://github.com/rikkahub/rikkahub) - Android 原生 LLM 聊天客户端，支持多 Provider 切换、Material You、workspace、插件、MCP 和自定义模型。`Kotlin` · `Android` · `ready`
 - [LastChat](https://github.com/Cocolalilal/LastChat) - RikkaHub fork，侧重隐私和个性化 Android 聊天体验，含 Provider preset、多模态输入、RAG 记忆和 UI 改造。`Kotlin` · `Android` · `adapt`
 - [rikkahub-auto-compress](https://github.com/innna327-source/rikkahub-auto-compress) - 非官方 RikkaHub fork，核心用途是自动滚动摘要与上下文压缩，基于 RikkaHub 2.2.5 代码线。`Kotlin` · `Android` · `adapt`

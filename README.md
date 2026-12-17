@@ -51,6 +51,7 @@ Anything unfinished or unclear is tagged `verify` or `adapt`.
 
 Chat clients, local workspaces, and web apps for day-to-day interaction with a companion or agent.
 
+- [CompanionChatUI](https://github.com/Janiecc/CompanionChatUI-Release) - iMessage-style SwiftUI demo for companion chats, with stickers, photos, and local mock replies. No model backend. Noncommercial source; proprietary motion binary optional. `Swift` · `iOS 26+` · `adapt`.
 - [RikkaHub](https://github.com/rikkahub/rikkahub) - Native Android LLM chat client with provider switching, Material You UI, workspace features, plugins, MCP support, and configurable models. `Kotlin` · `Android` · `ready`.
 - [LastChat](https://github.com/Cocolalilal/LastChat) - RikkaHub fork focused on a privacy-oriented Android chat experience, with provider presets, multimodal input, RAG memory, and UI changes. `Kotlin` · `Android` · `adapt`.
 - [rikkahub-auto-compress](https://github.com/innna327-source/rikkahub-auto-compress) - Unofficial RikkaHub fork for automatic rolling summaries and context compression, based on the RikkaHub 2.2.5 code line. `Kotlin` · `Android` · `adapt`.
