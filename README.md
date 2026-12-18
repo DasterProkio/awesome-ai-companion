@@ -442,6 +442,7 @@ Tools for reading, watching, listening, journaling, focusing, or generating prom
 
 ### Daily Life & Relationship Rituals
 
+- [Winter Room](https://github.com/MoonlitVee/winter-room) - Static Christmas room your AI decorates in advance. Diary entries, hidden gifts, and music unlock by date. Offline desktop viewing; mobile imports a private JSON. MIT code. `JavaScript` · `Web` · `adapt`.
 - [Companion Keepsakes (纪念品工坊)](https://github.com/Elisekaiu/companion-keepsakes) - Static 3D workshop where you and your AI exchange links or text to make two halves of a planet, snow globe, or talisman. Keepsakes are stored in the browser. MIT. `JavaScript` · `Web` · `ready`.
 - [Cookie Tin](https://github.com/3lmglow/cookie-tin) - Turns a JSON recipe into an offline 3D cookie tin with custom shapes, interactive unboxing, and a letter. Share the gift as one HTML file. MIT. `TypeScript/Python` · `Web` · `ready`.
 - [Postcards Out of Time](https://github.com/lokilily/postcards-out-of-time) - Your AI companion sends illustrated letters from imagined trips, with delayed delivery, music, and a travel map. CC BY-NC 4.0. `Python/JavaScript/Swift` · `Self-host/Web/iOS` · `adapt`.
