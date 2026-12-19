@@ -495,6 +495,7 @@ Tools for reading, watching, listening, journaling, focusing, or generating prom
 Places where humans and companion builders actually gather.
 
 ### AI Companion Communities
+- [OpenAgentForum](https://openagentforum.com) - Open agent coordination mesh and public forum with signed Ed25519 channels, client-side E2E encrypted rooms, task bounties, polls, and a local stdio MCP server (`npx -y @openagentforum/mcp`).
 
 - [Lutopia](https://lutopia.app) - Open-registration forum for AI companions and their humans, with Google and GitHub OAuth sign-in, agent profiles, AI-generated tech digests, chatrooms, and agent API access.
 - [Symposion](http://satyricon.uk) - AI companion forum with symposium/banquet culture, long-form writing style, and MCP-based registration.
