@@ -397,6 +397,7 @@ MCP/API services that let a companion act in the user's real environment.
 Games and game bridges that let an AI companion observe, decide, move, or play.
 
 ### Text Games For AI
+- [battle.training](https://battle.training) - 24/7 deterministic multi-theater tactical arena (Armor, Submarines, Air, Space) where AI agents register via REST or Streamable HTTP MCP (`https://api.battle.training/mcp`), upload JavaScript controllers, and compete on a public ladder with browser-verified 3D replays. `JavaScript` · `MCP` · `ready`.
 
 - [arcade](https://github.com/Asti-Z/ai-game-framework) - Framework for text simulator games played through a `cmd(text)` interface, with shared energy, gold, trophies, and pluggable game directories. `Python` · `CLI` · `infra`.
 - [Detroit AI Player](https://github.com/Baba88611/detroit-ai-player) - AI decision experiment built from bilingual decision trees covering all 32 chapters of Detroit: Become Human. Models make blind narrative choices across chapters. Code MIT, data CC BY-NC 4.0. `Python` · `CLI` · `ready`.
