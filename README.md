@@ -185,6 +185,7 @@ Systems that preserve what happened, who the companion is, and what emotional st
 - [OptMem](https://github.com/VictorTaelin/OptMem) - Memory for CLI agents: an append-only note log plus a binary tree of one-line summaries the agent writes itself; wake reads a fixed-size view, zoom opens a line down to raw notes. No license. `Python` · `Any` · `infra`.
 - [Hindsight](https://github.com/vectorize-io/hindsight) - General agent memory server: LLM fact extraction, four-way recall (vector, BM25, entity graph, time), evidence-backed observations refined over time, per-bank MCP. MIT; paid Cloud optional. `Python` · `Self-host` · `infra`.
 - [Dusha](https://github.com/Somme4096/dusha) - Self-hosted companion LLM proxy that injects identity, SQLite FTS5 recall, and affect into compatible requests, with MCP tools and a proactive queue. Apache-2.0. `Python` · `Self-host` · `infra`.
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ### Affect & Drives
 
