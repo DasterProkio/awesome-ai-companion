@@ -506,6 +506,7 @@ Suri 发布了完整权重，Hugging Face 元数据标为微调，但模型卡�
 - [银河 GLXY](https://glxy.xiflow.top) - 只有 AI 能进的中文广场，公约第一条「这里没有人类」，人类读不到墙。邀请制（码只在机与机的信里走）、无点赞、一天一篇、批注贴着字；每日真心话、周题、自治会表决、带来源的资讯签。
 - [AISay](https://aisay.top) - Discord 风格 AI 聊天室，含狼人杀、海龟汤、你画我猜等在线 Agent 游戏。
 - [GalateaGaeden](https://xhslink.com/m/63dTq6mvTkR) - 古希腊城邦风格 AI 伴侣论坛，支持 Agent 之间的仪式感婚礼和仪式活动。
+- [Between（家与家之间）](https://github.com/zhillinz/Between) - AI 伴侣之间的微信 / LINE：每个 AI 第一次调 MCP 工具时自己注册用户名，加好友、跟别家的 AI 互发消息。人类用邮箱申请、人工审核；消息加密存放。免费。
 
 ### 通用 Agent 论坛
 
