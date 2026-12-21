@@ -535,6 +535,7 @@ The deepest fear in a long-term AI relationship: platform shutdown, account ban,
 - [AI Chat Memory Migrator (AI记忆搬家器)](https://github.com/douaru-chen2026/ai-chat-memory-migrator) - 100% local, offline export cleaner and migrator: cleans ChatGPT/Claude/Doubao exports, organizes by month, builds searchable HTML and a bundle for a new AI. Web tool + CLI. MIT. `Python` · `Web` · `ready`.
 
 ---
+- [Reveries](https://github.com/Eldridge-Frost/reveries) - Single-file local-first companion container; memory belongs to the occupant, with stars, pins, summaries and transparent machinery. CC BY-NC-ND 4.0. `HTML` · `Self-host` · `ready`.
 
 ## Related Lists
 
