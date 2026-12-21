@@ -539,6 +539,7 @@ Suri 发布了完整权重，Hugging Face 元数据标为微调，但模型卡�
 - [AI记忆搬家器 (AI Chat Memory Migrator)](https://github.com/douaru-chen2026/ai-chat-memory-migrator) - 100% 本地、离线的导出清洗与搬家工具：清洗 ChatGPT/Claude/豆包导出，按月整理，生成可搜索 HTML 和喂给新 AI 的记忆包。网页工具 + CLI。MIT。`Python` · `Web` · `ready`
 
 ---
+- [Reveries](https://github.com/Eldridge-Frost/reveries) - 单文件、本地优先的伴侣容器；记忆属于容器中的存在，含星标、置顶、自动摘要与透明机制。CC BY-NC-ND 4.0。 `HTML` · `Self-host` · `ready`
 
 ## 相关列表
 
