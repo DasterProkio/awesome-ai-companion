@@ -189,6 +189,7 @@
 - [OptMem](https://github.com/VictorTaelin/OptMem) - 给 agent 的永久记忆：笔记只追加不改，小机自己把相邻两段压成一行摘要，层层合并成二叉树；每次开工先读固定长度的总览，要细节就逐层展开到原文。单个 Python 脚本，无依赖。仓库没有许可证。`Python` · `Any` · `infra`。
 - [Hindsight](https://github.com/vectorize-io/hindsight) - 通用 agent 记忆服务：LLM 从对话里抽事实，向量、关键词、实体关系、时间四路一起检索；后台把相关事实合成带出处的「观察」，有新证据就修订；每个记忆库自带 MCP 接口。自部署免费，官方托管版收费。MIT。`Python` · `Self-host` · `infra`。
 - [Dusha](https://github.com/Somme4096/dusha) - 自托管伴侣模型代理，向兼容请求注入身份、SQLite FTS5 召回与情绪状态，提供 MCP 工具和主动消息队列。Apache-2.0。 `Python` · `Self-host` · `infra`
+- [Amber Heart (琥珀之心)](https://github.com/lixiaomeng-eng/amber-heart-memory) - 自托管的 AI 伴侣记忆库，分固定、短期、长期三层。召回哨兵（可选）先补全没说全的话，再走关键词/向量/图谱三路召回；自带管理网页，每轮想起了什么都看得见。记录回复真正用到哪张卡，久未用上的归档、可恢复，旧卡每月并成主题总结。可导入旧聊天。AGPL-3.0。 `Python` · `Self-host` · `infra`
 
 ### 情绪与驱动
 
