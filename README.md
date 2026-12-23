@@ -267,6 +267,7 @@ Evaluation resources for personality consistency, emotional intelligence, long-t
 - [INTIMA](https://huggingface.co/datasets/AI-companionship/INTIMA) - Benchmark for model behavior in human–AI companionship scenarios.
 - [EQ-Bench](https://github.com/EQ-bench/EQ-Bench) - A suite of emotional intelligence evaluations for language models.
 - [Spiral-Bench](https://github.com/sam-paech/spiral-bench) - Evaluates sycophancy and delusion reinforcement in multi-turn conversations.
+- [AIChatIndex Benchmarks](https://github.com/eternalsun2000/aichatindex-benchmarks) - 50-turn memory recall, 8K distractor Temporal Drift (Protocol v1.3), and AI slop & anti-sycophancy benchmarks across companion platforms and open-weight LLM APIs ([live leaderboard](https://aichatindex.com/benchmarks/models/)).
 - [InCharacter](https://github.com/Neph0s/InCharacter) - Uses psychological interviews to assess fidelity to a character’s personality.
 - [CharacterEval](https://github.com/morecry/CharacterEval) - Chinese benchmark for character portrayal and role-playing dialogue.
 - [PersonaGym](https://personagym.com/) - Dynamically evaluates persona-based agents across scenarios.
