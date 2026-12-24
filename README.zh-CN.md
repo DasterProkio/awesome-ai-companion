@@ -196,6 +196,7 @@
 - [unspoken-heart (Affect Desire Engine)](https://github.com/suki052/unspoken-heart/tree/main/affect-desire-engine) - Python 库，从模型回复末尾提取事件，结算情绪与欲望，并按时间和轮次回落；无需额外模型调用，可选 SQLite。MIT。 `Python` · `Any` · `infra`
 - [Drivesoid](https://github.com/A1batr055/Drivesoid) - AI 人格 HTTP sidecar，根据对话和睡眠周期事件追踪疲劳、思念、焦虑、玩心、保护欲、亲密等情绪驱动。`JavaScript` · `Self-host` · `infra`
 - [心潮·念 (Xinchao·Nian)](https://github.com/tianyupaipai-cmd/xinchao-nian) - 会惦记你的 AI 心智：心潮驱力引擎（想念、好奇、偏爱等 11 股）+ Ombre Brain 记忆库融合，两层情绪、慢变底色、做梦，Docker 一键部署。AGPL，非商业（含 OB 约束）。`Python` · `Self-host` · `adapt`
+- [Desire System 2.0](https://github.com/chaodeng060-source/Desire-System-2.0) - 陪伴 AI 的 12 维耦合驱动（想念、吃醋、护着、欲望等），决定它什么时候主动开口；唤起单独计算，对方说慢就慢、说停就停。附完整机制文档。AGPL-3.0。`Python` · `Any` · `infra`
 - [chord-affect-anchors](https://github.com/CyberSealNull/chord-affect-anchors) - 文本原生情绪锚点概念稿：用一句语境加一组和弦进程记录当下情绪温度，便于后续会话恢复近似状态。纯规范，无可运行代码。 `Spec` · `Any` · `infra`
 - [OmniDimen-Emotion](https://github.com/OmniDimen/OmniDimen-Emotion) - 面向边缘部署的 Qwen 情绪专用模型和 GGUF 权重，用于情绪识别与情绪感知文本生成。`Model` · `Any` · `infra`
 - [Eventide](https://github.com/chuli1122/Eventide) - AI 伴侣生理状态引擎：身体周期、7 项身体数值、18 类短时事件、梦境联动和互动结算（JSON 安全写回）。偏 NSFW 向。非商业使用。 `Python` · `Any` · `infra`
