@@ -35,6 +35,7 @@ The patterns below come up repeatedly in this repository and are closed right aw
 4. Use the existing language, platform, and readiness metadata format.
 5. End the entry with proper punctuation and run `npx awesome-lint` before opening a pull request.
 6. If you are submitting your own project, say so in the pull request, state whether there is a paid version or commercial affiliation (and what any paid tier adds), and note in one sentence how it differs from existing entries in the same section.
+7. **Optional:** If you mainly introduce or demo the project on social media (such as X/Twitter, Reddit, Xiaohongshu, Bilibili, or YouTube), feel free to include a link to that post in the PR description. It stays in the PR (not added to the README) and helps reviewers see real demos and community feedback faster. Skip this if you do not have one; review still relies on reading the code.
 
 Please update `README.zh-CN.md` when you can provide an accurate Chinese translation. Otherwise, call out the missing translation in the pull request so it can be reviewed separately.
 
