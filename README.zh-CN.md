@@ -336,6 +336,7 @@ Suri 发布了完整权重，Hugging Face 元数据标为微调，但模型卡�
 - [svakom-ble-ai](https://github.com/vickyldr/svakom-ble-ai) - SVAKOM SL278H 蓝牙协议逆向笔记与样本代码；AI 远程控制服务端未随仓库提供。`Python` · `Any` · `adapt`
 - [Toy-Relay-AI-mcp-SOSEXY](https://github.com/tutu-kitty/Toy-Relay-AI-mcp-SOSEXY) - 面向人机恋的 MCP 玩具中继：通过 Web Bluetooth 网页中继，让移动端 MCP 伴侣（如 RikkaHub）一句话控制啵啵贝 BLE 玩具。MIT。`HTML/Python` · `Web` · `ready`。
 - [cachito-ble-mcp-relay](https://github.com/yoruuuchan/cachito-ble-mcp-relay) - 基于 BLE 广播逆向的 Cachito 失控 2.0 硬件 MCP 中继：通过 Android 原生广播发送吸吮/震动指令，含安全上限限制。MIT。`TypeScript/Java` · `Android` · `adapt`
+- [AI-intoU（樱趣）](https://github.com/MorphieEndless/AI-intoU) - 自托管 MCP 服务端与原生 Android 应用，手机通过蓝牙直连 SVAKOM SX589B，无需 Intiface Central。`Python/Kotlin` · `Android/Self-host` · `adapt`。
 
 ### 表情包库
 
