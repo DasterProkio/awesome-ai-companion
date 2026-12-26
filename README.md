@@ -121,6 +121,7 @@ Interfaces that give a companion a home-like space, phone-like surface, or persi
 - [Morrow](https://github.com/ariaprism/Morrow) - Private companion space (Flask/PWA): branching chats, rolling memory, diary, keepsakes, cycle logs & music. Proactive Web Push, MCP tools and encrypted backups. MIT. `Python` · `Self-host` · `ready`.
 - [Anzhi's Phone (安知手机)](https://github.com/Cami-Ose/Anzhi-s-Phone) - LineageOS 23.2 custom ROM that lets an AI agent live in the OS as a privileged system service: reads and operates the UI via accessibility, triages notifications, wakes on schedules and device events, dreams, and leaves last words at shutdown. Pixel 6a only, build from source; the VPS brain is not included. Code non-commercial share-alike, design all rights reserved. `Kotlin` · `Android ROM` · `verify`.
 - [Reveries](https://github.com/Eldridge-Frost/reveries) - Single-file local companion space (plus Android APK): Loft rooms, thought stream, pinned memory, vitality, games, BYOK. Source-available CC BY-NC-ND 4.0 (no mods). `HTML` · `Web/Android` · `ready`.
+- [WiseGuy](https://github.com/Eldridge-Frost/wiseguy) - Single-file local AI friend/squire (plus Android APK): star/pin memory from day one, sparks, thoughts, Lucy's tape, Hotline voice, BYOK. Source-available CC BY-NC-ND 4.0 (no mods). `HTML` · `Web/Android` · `ready`.
 
 ---
 
