@@ -333,6 +333,7 @@ Projects that give a companion voice, visual presence, or a physical channel.
 - [svakom-ble-ai](https://github.com/vickyldr/svakom-ble-ai) - BLE protocol reverse-engineering notes and sample code for the SVAKOM SL278H; the AI remote-control server is not included in the repo. `Python` · `Any` · `adapt`.
 - [Toy-Relay-AI-mcp-SOSEXY](https://github.com/tutu-kitty/Toy-Relay-AI-mcp-SOSEXY) - MCP server and Web Bluetooth relay letting an AI companion control BLE toys directly from mobile chat clients (RikkaHub, etc.). MIT. `HTML/Python` · `Web` · `ready`.
 - [cachito-ble-mcp-relay](https://github.com/yoruuuchan/cachito-ble-mcp-relay) - MCP relay for Cachito 失控 2.0 via reverse-engineered BLE legacy advertisements. Includes suction/vibration tools and safety limits. MIT. `TypeScript/Java` · `Android` · `adapt`.
+- [AI-intoU (樱趣)](https://github.com/MorphieEndless/AI-intoU) - Self-hosted MCP server and native Android app for direct BLE control of SVAKOM SX589B. `Python/Kotlin` · `Android/Self-host` · `adapt`.
 
 ### Sticker Libraries (表情包库)
 
