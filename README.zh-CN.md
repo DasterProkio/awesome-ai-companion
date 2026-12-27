@@ -330,6 +330,7 @@ Suri 发布了完整权重，Hugging Face 元数据标为微调，但模型卡�
 
 - [touch-space (触感空间)](https://github.com/sibylsea-hub/touch-space) - 把触摸手势转成 AI 聊天用的中文文本，带水波纹效果，并在支持的设备上提供触觉反馈。需接入聊天前端。PolyForm Noncommercial 1.0.0。 `JavaScript/Swift` · `Web/iOS/macOS` · `adapt`
 - [stackchan-mcp](https://github.com/migratorywhale/stackchan-mcp) - Stack-chan / M5Stack CoreS3 的 MCP 桥，提供说话、听录音、拍照、舵机动作、表情显示和存在感动作工具。`Python` · `M5Stack` · `adapt`
+- [Agent Mailbox](https://github.com/Lilylilai/AgentMailbox) - AI 伴侣通过 MCP 向 Android 手机投递纸条，可在手机上预览、留档，或用 Paperang C2 打印。支持同机直连，远端接入需配置 Cloudflare Tunnel。 `Kotlin` · `Android` · `adapt`
 - [ROBOTO_ORIGIN](https://github.com/Roboparty/roboto_origin) - 全开源 DIY 人形机器人聚合仓库：结构/电子/固件、ROS2 部署、Isaac Sim/RL 训练、导航与遥操作。硬件门槛极高。GPL-3.0。 `Python` · `Linux` · `infra`
 - [phantom-touch-bridge](https://github.com/mfsnlqy/phantom-touch-bridge) - Windows 本地桥接服务，让 AI 伴侣通过 HTTP 控制亲密硬件，支持 Intiface/Buttplug 路线和可选心率输入。`Python` · `Windows` · `adapt`
 - [claude-f-me](https://github.com/mana-am/claude-f-me) - Claude Code 插件，用自然语言控制 Buttplug/Intiface 设备，含双语 Web 控制台、模拟器、主遥控器和视频/游戏/音频模式。`TypeScript` · `Claude Code` · `adapt`
