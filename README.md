@@ -94,6 +94,7 @@ Chat clients, local workspaces, and web apps for day-to-day interaction with a c
 - [Daemonkey (守护猴)](https://github.com/Vaan21th/daemonkey-agent) - Local companion daemon: profile, diary and searchable memory stay on disk across model swaps; a workbench that edits only the marked part of a document, scheduled jobs, and a room view. AGPL-3.0. `Python` · `Windows/macOS` · `verify`.
 
 ---
+- [Alook](https://github.com/alookai/alook) - Open-source (Apache-2.0) local-first multiplayer chat workspace where humans and persistent local agents (Claude Code, Codex, OpenCode, Cursor) collaborate in channels, threads, and DMs with local privacy filters and mobile/web access ([alook.ai](https://alook.ai)). `TypeScript` · `Cross-platform` · `ready`.
 
 ## Virtual Phones & Companion Spaces
 
