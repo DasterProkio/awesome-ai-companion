@@ -96,6 +96,7 @@
 - [GranCyan](https://github.com/KardKuro/GranCyan-open) - 本地优先的 AI 陪伴客户端：Electron 桌面 exe + 安卓 APK 前端；接自己的 API key 或本机已登录的 Claude/Codex/Gemini 官方 CLI，含向量记忆、日记、梦、共读、TTS、偷看屏幕。AGPL-3.0。`JavaScript` · `Windows/Android` · `ready`
 - [Synthetic Heart](https://github.com/XargonWan/Synthetic_Heart) - 自托管人格框架：身份和记忆存在数据库而不是单次会话里，同一个伴侣能跟着你出现在 Discord、Telegram 和网页端；插件化，对内对外都是 OpenAI 兼容接口。GPL-3.0 附加条款。 `Python` · `Self-host` · `adapt`
 - [Daemonkey (守护猴)](https://github.com/Vaan21th/daemonkey-agent) - 装在自己电脑上的常驻伴侣：档案、日记和可检索记忆都存在本地，换模型也不丢；工作台只改你圈出的那段文档，还有定时任务和房间视图。仓库内附预编译 exe。AGPL-3.0。 `Python` · `Windows/macOS` · `verify`
+- [Qiuyue OS (秋月 OS)](https://github.com/Qiuyue-OS/Qiuyue) - 开源数字生命操作系统。同一个 AI 伙伴在不同应用里延续自己的个性和经历。没人聊天时，它也能读 RSS 订阅、画画、写日记。需自备能看图的模型。 `TypeScript` · `Windows/macOS/Linux/Self-host` · `adapt`.
 
 ---
 
