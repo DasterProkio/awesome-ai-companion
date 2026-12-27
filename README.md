@@ -99,6 +99,7 @@ Chat clients, local workspaces, and web apps for day-to-day interaction with a c
 
 Interfaces that give a companion a home-like space, phone-like surface, or persistent private environment beyond a plain chat window.
 
+- [小手机 (Xiaoshouji)](https://github.com/zgfanfan/xiao-shou-ji) - 18+ virtual-phone PWA with character chat, lorebooks, in-person story mode, and a workshop with an optional self-hosted sharing backend. BYOK. AGPL-3.0-or-later; typing effect is noncommercial. `HTML/JavaScript` · `Web` · `adapt`.
 - [KI-CO (小屋)](https://github.com/Kisera001/KI-CO) - Local-first companion cottage with long chat, persona core, memory notes, diary/chronicle, life line, state card, cinema room, settings, and lightweight memory recall. `TypeScript` · `Web` · `ready`.
 - [InternalBeyond (边界之外)](https://github.com/Sui-IB/InternalBeyond) - Offline single-file personal site with pixel room, multi-port AI chat, blog/diary, AI letters, memory star map, music player, and DIY assets. Defaults are tied to the author's worldbuilding. `HTML` · `Web` · `adapt`.
 - [柚月小手机 (Yuzuki's Little Phone)](https://github.com/gaigai315/yuzuki-phone) - SillyTavern-oriented virtual phone system with WeChat-like chat, Moments, Weibo trends, video calls, story injection mode, and an independent API mode that avoids polluting the main roleplay log. `JavaScript` · `SillyTavern` · `adapt`.
