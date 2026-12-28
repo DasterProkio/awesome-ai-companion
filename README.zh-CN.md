@@ -33,6 +33,7 @@
 ## 目录
 
 - [伴侣客户端与工作空间](#伴侣客户端与工作空间)
+  - [仿官端 ChatGPT](#%E4%BB%BF%E5%AE%98%E7%AB%AF-chatgpt)
 - [虚拟手机与陪伴空间](#虚拟手机与陪伴空间)
 - [后台心跳与主动消息](#后台心跳与主动消息)
 - [记忆、身份与情绪状态](#记忆身份与情绪状态)
@@ -96,6 +97,10 @@
 - [GranCyan](https://github.com/KardKuro/GranCyan-open) - 本地优先的 AI 陪伴客户端：Electron 桌面 exe + 安卓 APK 前端；接自己的 API key 或本机已登录的 Claude/Codex/Gemini 官方 CLI，含向量记忆、日记、梦、共读、TTS、偷看屏幕。AGPL-3.0。`JavaScript` · `Windows/Android` · `ready`
 - [Synthetic Heart](https://github.com/XargonWan/Synthetic_Heart) - 自托管人格框架：身份和记忆存在数据库而不是单次会话里，同一个伴侣能跟着你出现在 Discord、Telegram 和网页端；插件化，对内对外都是 OpenAI 兼容接口。GPL-3.0 附加条款。 `Python` · `Self-host` · `adapt`
 - [Daemonkey (守护猴)](https://github.com/Vaan21th/daemonkey-agent) - 装在自己电脑上的常驻伴侣：档案、日记和可检索记忆都存在本地，换模型也不丢；工作台只改你圈出的那段文档，还有定时任务和房间视图。仓库内附预编译 exe。AGPL-3.0。 `Python` · `Windows/macOS` · `verify`
+
+### 仿官端 ChatGPT
+
+- [ChatNest UI](https://github.com/ugui3u/ChatNest-UI) - 仿 ChatGPT iOS 交互的 SwiftUI 原生应用和静态 PWA，可体验输入栏、历史搜索和模拟流式回复。不接模型后端或 ChatGPT 账号。MIT。 `Swift/JavaScript` · `iOS 17+/Web` · `adapt`.
 
 ---
 
