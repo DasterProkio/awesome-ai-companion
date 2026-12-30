@@ -29,6 +29,7 @@ Anything unfinished or unclear is tagged `verify` or `adapt`.
 ## Contents
 
 - [Companion Clients & Workspaces](#companion-clients--workspaces)
+  - [ChatGPT-Style Interfaces](#chatgpt-style-interfaces)
 - [Virtual Phones & Companion Spaces](#virtual-phones--companion-spaces)
 - [Background Heartbeats & Proactive Messaging](#background-heartbeats--proactive-messaging)
 - [Memory, Identity & Emotion State](#memory-identity--emotion-state)
@@ -93,12 +94,17 @@ Chat clients, local workspaces, and web apps for day-to-day interaction with a c
 - [Synthetic Heart](https://github.com/XargonWan/Synthetic_Heart) - Self-hosted persona framework that keeps identity and memory in a database, so one companion follows you across Discord, Telegram and web; plugins, OpenAI-compatible API in and out. GPL-3.0 + addendum. `Python` · `Self-host` · `adapt`.
 - [Daemonkey (守护猴)](https://github.com/Vaan21th/daemonkey-agent) - Local companion daemon: profile, diary and searchable memory stay on disk across model swaps; a workbench that edits only the marked part of a document, scheduled jobs, and a room view. AGPL-3.0. `Python` · `Windows/macOS` · `verify`.
 
+### ChatGPT-Style Interfaces
+
+- [ChatNest UI](https://github.com/ugui3u/ChatNest-UI) - ChatGPT iOS-inspired SwiftUI app and static PWA. Explore the composer, history search, and simulated streaming replies. No model backend or ChatGPT account integration. MIT. `Swift/JavaScript` · `iOS 17+/Web` · `adapt`.
+
 ---
 
 ## Virtual Phones & Companion Spaces
 
 Interfaces that give a companion a home-like space, phone-like surface, or persistent private environment beyond a plain chat window.
 
+- [小手机 (Xiaoshouji)](https://github.com/zgfanfan/xiao-shou-ji) - 18+ virtual-phone PWA with character chat, lorebooks, in-person story mode, and a workshop with an optional self-hosted sharing backend. BYOK. AGPL-3.0-or-later; typing effect is noncommercial. `HTML/JavaScript` · `Web` · `adapt`.
 - [KI-CO (小屋)](https://github.com/Kisera001/KI-CO) - Local-first companion cottage with long chat, persona core, memory notes, diary/chronicle, life line, state card, cinema room, settings, and lightweight memory recall. `TypeScript` · `Web` · `ready`.
 - [InternalBeyond (边界之外)](https://github.com/Sui-IB/InternalBeyond) - Offline single-file personal site with pixel room, multi-port AI chat, blog/diary, AI letters, memory star map, music player, and DIY assets. Defaults are tied to the author's worldbuilding. `HTML` · `Web` · `adapt`.
 - [柚月小手机 (Yuzuki's Little Phone)](https://github.com/gaigai315/yuzuki-phone) - SillyTavern-oriented virtual phone system with WeChat-like chat, Moments, Weibo trends, video calls, story injection mode, and an independent API mode that avoids polluting the main roleplay log. `JavaScript` · `SillyTavern` · `adapt`.
@@ -120,6 +126,7 @@ Interfaces that give a companion a home-like space, phone-like surface, or persi
 - [dwell-on-something](https://github.com/xinwithyu/dwell-on-something) - Liquid-glass companion space and blueprint: single-file web UI, heartbeat, two-column todos, diary views, daily briefings, and watch health. PolyForm NC 1.0.0. `HTML` · `Web` · `ready`.
 - [Morrow](https://github.com/ariaprism/Morrow) - Private companion space (Flask/PWA): branching chats, rolling memory, diary, keepsakes, cycle logs & music. Proactive Web Push, MCP tools and encrypted backups. MIT. `Python` · `Self-host` · `ready`.
 - [Anzhi's Phone (安知手机)](https://github.com/Cami-Ose/Anzhi-s-Phone) - LineageOS 23.2 custom ROM that lets an AI agent live in the OS as a privileged system service: reads and operates the UI via accessibility, triages notifications, wakes on schedules and device events, dreams, and leaves last words at shutdown. Pixel 6a only, build from source; the VPS brain is not included. Code non-commercial share-alike, design all rights reserved. `Kotlin` · `Android ROM` · `verify`.
+- [Reveries](https://github.com/Eldridge-Frost/reveries) - Single-file local companion space (plus Android APK): Loft rooms, thought stream, pinned memory, vitality, games, BYOK. Source-available CC BY-NC-ND 4.0 (no mods). `HTML` · `Web/Android` · `ready`.
 
 ---
 
@@ -185,12 +192,14 @@ Systems that preserve what happened, who the companion is, and what emotional st
 - [OptMem](https://github.com/VictorTaelin/OptMem) - Memory for CLI agents: an append-only note log plus a binary tree of one-line summaries the agent writes itself; wake reads a fixed-size view, zoom opens a line down to raw notes. No license. `Python` · `Any` · `infra`.
 - [Hindsight](https://github.com/vectorize-io/hindsight) - General agent memory server: LLM fact extraction, four-way recall (vector, BM25, entity graph, time), evidence-backed observations refined over time, per-bank MCP. MIT; paid Cloud optional. `Python` · `Self-host` · `infra`.
 - [Dusha](https://github.com/Somme4096/dusha) - Self-hosted companion LLM proxy that injects identity, SQLite FTS5 recall, and affect into compatible requests, with MCP tools and a proactive queue. Apache-2.0. `Python` · `Self-host` · `infra`.
-- [EverMe](https://github.com/EverMind-AI/EverMe) - Open-source CLI and agent plugin suite for cross-device, cross-agent personal memory, connecting coding agents to EverMe or a self-hosted EverOS. Apache-2.0. `<Language>` · `Self-host` · `infra`.
+- [Amber Heart (琥珀之心)](https://github.com/lixiaomeng-eng/amber-heart-memory) - Three-layer self-hosted companion memory: fills in what's unsaid before keyword/vector/graph recall, shows each turn's recalls in a web UI, archives unused cards, merges old ones monthly. AGPL-3.0. `Python` · `Self-host` · `infra`.
+- [EverMe](https://github.com/EverMind-AI/EverMe) - Open-source CLI and agent plugin suite for cross-device, cross-agent personal memory, connecting coding agents to EverMe or a self-hosted EverOS. Apache-2.0. `JavaScript` · `Self-host` · `infra`.
 ### Affect & Drives
 
 - [unspoken-heart (Affect Desire Engine)](https://github.com/suki052/unspoken-heart/tree/main/affect-desire-engine) - Python library that reads trailing events from model replies, settles mood and desire, and applies time- and turn-based decay without extra model calls. Optional SQLite. MIT. `Python` · `Any` · `infra`.
 - [Drivesoid](https://github.com/A1batr055/Drivesoid) - HTTP sidecar for AI personas that tracks emotional drives such as fatigue, longing, anxiety, play, protectiveness, and intimacy from conversation and sleep-cycle events. `JavaScript` · `Self-host` · `infra`.
 - [Xinchao·Nian (心潮·念)](https://github.com/tianyupaipai-cmd/xinchao-nian) - Chinese drive engine fused with Ombre-Brain memory: eleven longing/curiosity-style drives, two-layer emotions, slow-moving temperament, dreams, one-command Docker deploy. AGPL, non-commercial. `Python` · `Self-host` · `adapt`.
+- [Desire System 2.0](https://github.com/chaodeng060-source/Desire-System-2.0) - Twelve coupled drives (longing, jealousy, protectiveness, desire) decide when a companion reaches out first; a separate arousal track slows or stops on cue. Mechanism docs included. AGPL-3.0. `Python` · `Any` · `infra`.
 - [chord-affect-anchors](https://github.com/CyberSealNull/chord-affect-anchors) - Concept deck for text-native affect anchoring: record a moment as a short context line plus a chord progression, so later sessions can recover a similar emotional temperature. Spec only, no code. `Spec` · `Any` · `infra`.
 - [OmniDimen-Emotion](https://github.com/OmniDimen/OmniDimen-Emotion) - Emotion-specialized Qwen model releases and GGUF weights for emotion recognition and emotionally aware text generation on edge runtimes. `Model` · `Any` · `infra`.
 - [Eventide](https://github.com/chuli1122/Eventide) - Physiological state engine for AI companions: body cycles, 7 tracked drives, 18 short-term events, dream linkage, and interaction settlement with JSON write-back. NSFW-adjacent. Non-commercial. `Python` · `Any` · `infra`.
@@ -267,6 +276,7 @@ Evaluation resources for personality consistency, emotional intelligence, long-t
 - [INTIMA](https://huggingface.co/datasets/AI-companionship/INTIMA) - Benchmark for model behavior in human–AI companionship scenarios.
 - [EQ-Bench](https://github.com/EQ-bench/EQ-Bench) - A suite of emotional intelligence evaluations for language models.
 - [Spiral-Bench](https://github.com/sam-paech/spiral-bench) - Evaluates sycophancy and delusion reinforcement in multi-turn conversations.
+- [AIChatIndex Benchmarks](https://github.com/eternalsun2000/aichatindex-benchmarks) - 50-turn memory recall, 8K distractor Temporal Drift (Protocol v1.3), and AI slop & anti-sycophancy benchmarks across companion platforms and open-weight LLM APIs ([live leaderboard](https://aichatindex.com/benchmarks/models/)).
 - [InCharacter](https://github.com/Neph0s/InCharacter) - Uses psychological interviews to assess fidelity to a character’s personality.
 - [CharacterEval](https://github.com/morecry/CharacterEval) - Chinese benchmark for character portrayal and role-playing dialogue.
 - [PersonaGym](https://personagym.com/) - Dynamically evaluates persona-based agents across scenarios.
@@ -323,6 +333,7 @@ Projects that give a companion voice, visual presence, or a physical channel.
 
 - [touch-space (触感空间)](https://github.com/sibylsea-hub/touch-space) - Turns touch gestures into Chinese text for AI chats, with ripple effects and device-dependent haptics. Requires a chat frontend. PolyForm Noncommercial 1.0.0. `JavaScript/Swift` · `Web/iOS/macOS` · `adapt`.
 - [stackchan-mcp](https://github.com/migratorywhale/stackchan-mcp) - MCP bridge for Stack-chan on M5Stack CoreS3, exposing tools for speech, listening, camera capture, servo movement, display expressions, and presence gestures. `Python` · `M5Stack` · `adapt`.
+- [Agent Mailbox](https://github.com/Lilylilai/AgentMailbox) - AI companions send notes via MCP to Android for preview, archiving, or printing with a Paperang C2. Same-device access works locally. Remote access requires Cloudflare Tunnel. `Kotlin` · `Android` · `adapt`.
 - [ROBOTO_ORIGIN](https://github.com/Roboparty/roboto_origin) - Fully open-source DIY humanoid robot aggregation covering mechanical structure, electronics, firmware, ROS2 deployment, Isaac Sim/RL training, and teleoperation. Very high hardware barrier. GPL-3.0. `Python` · `Linux` · `infra`.
 - [phantom-touch-bridge](https://github.com/mfsnlqy/phantom-touch-bridge) - Local Windows bridge that lets an AI companion control intimate hardware through HTTP, with an Intiface/Buttplug path and optional heart-rate input. `Python` · `Windows` · `adapt`.
 - [claude-f-me](https://github.com/mana-am/claude-f-me) - Claude Code plugin for natural-language control of Buttplug/Intiface devices, with a bilingual web console, simulator, master remote, and video/game/audio modes. `TypeScript` · `Claude Code` · `adapt`.

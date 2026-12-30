@@ -33,6 +33,7 @@
 ## 目录
 
 - [伴侣客户端与工作空间](#伴侣客户端与工作空间)
+  - [仿官端 ChatGPT](#%E4%BB%BF%E5%AE%98%E7%AB%AF-chatgpt)
 - [虚拟手机与陪伴空间](#虚拟手机与陪伴空间)
 - [后台心跳与主动消息](#后台心跳与主动消息)
 - [记忆、身份与情绪状态](#记忆身份与情绪状态)
@@ -97,12 +98,17 @@
 - [Synthetic Heart](https://github.com/XargonWan/Synthetic_Heart) - 自托管人格框架：身份和记忆存在数据库而不是单次会话里，同一个伴侣能跟着你出现在 Discord、Telegram 和网页端；插件化，对内对外都是 OpenAI 兼容接口。GPL-3.0 附加条款。 `Python` · `Self-host` · `adapt`
 - [Daemonkey (守护猴)](https://github.com/Vaan21th/daemonkey-agent) - 装在自己电脑上的常驻伴侣：档案、日记和可检索记忆都存在本地，换模型也不丢；工作台只改你圈出的那段文档，还有定时任务和房间视图。仓库内附预编译 exe。AGPL-3.0。 `Python` · `Windows/macOS` · `verify`
 
+### 仿官端 ChatGPT
+
+- [ChatNest UI](https://github.com/ugui3u/ChatNest-UI) - 仿 ChatGPT iOS 交互的 SwiftUI 原生应用和静态 PWA，可体验输入栏、历史搜索和模拟流式回复。不接模型后端或 ChatGPT 账号。MIT。 `Swift/JavaScript` · `iOS 17+/Web` · `adapt`.
+
 ---
 
 ## 虚拟手机与陪伴空间
 
 给伴侣一个家、手机界面或持久私密环境，而不是只停留在聊天窗口。
 
+- [小手机 (Xiaoshouji)](https://github.com/zgfanfan/xiao-shou-ji) - 18+ 虚拟手机 PWA，含角色聊天、世界书、线下剧情与工坊，分享库后端可自托管。自备模型密钥。AGPL-3.0-or-later；「看他打字」部分限非商业使用。 `HTML/JavaScript` · `Web` · `adapt`
 - [KI-CO (小屋)](https://github.com/Kisera001/KI-CO) - 本地优先陪伴小屋，含长对话、人格核、记忆档案、日记/时光记录、近期生活线、状态卡、观影室、设置和轻量记忆召回。`TypeScript` · `Web` · `ready`
 - [InternalBeyond (边界之外)](https://github.com/Sui-IB/InternalBeyond) - 离线单文件个人空间：像素房间、多端口 AI 聊天、日志/日记、AI 书信、记忆星图、音乐播放器和 DIY 素材。默认内容绑定作者个人世界观。 `HTML` · `Web` · `adapt`
 - [柚月小手机 (Yuzuki's Little Phone)](https://github.com/gaigai315/yuzuki-phone) - 面向 SillyTavern 的虚拟手机系统，含微信式聊天、朋友圈、微博热搜、视频通话、剧情注入模式和不污染主线记录的独立 API 模式。`JavaScript` · `SillyTavern` · `adapt`
@@ -124,6 +130,7 @@
 - [dwell-on-something](https://github.com/xinwithyu/dwell-on-something) - 液态玻璃质感单文件伴侣空间与架构指南：含自主心跳、双人待办、五视图日记、专属日报、日历与手表健康接入。PolyForm NC 1.0.0。`HTML` · `Web` · `ready`。
 - [Morrow](https://github.com/ariaprism/Morrow) - 私人 AI 陪伴空间（Flask/PWA 自托管）：对话分支与滚动记忆，内置便签、日记、珍藏纪念物、周期记录与一起听歌。含定时主动消息、Web Push、MCP 工具与加密备份。MIT。 `Python` · `Self-host` · `ready`。
 - [安知手机 (Anzhi's Phone)](https://github.com/Cami-Ose/Anzhi-s-Phone) - 基于 LineageOS 23.2 的定制系统，让小机作为系统级服务住进手机：用无障碍读界面、替你操作手机，给通知分类，定时或按设备事件自己醒来，会做梦，关机前留一句遗言。只支持 Pixel 6a，需自行编译，不提供镜像；小机的「大脑」后端没有公开，要自己搭。代码非商用、改了须同许可公开，UI 设计保留全部权利。`Kotlin` · `Android ROM` · `verify`。
+- [Reveries](https://github.com/Eldridge-Frost/reveries) - 单文件本地优先伴侣空间（另附安卓 APK / F-Droid）：含阁楼多房间、思绪流、星标/置顶记忆、精力值、小游戏与自接 API（BYOK）。公开源码，CC BY-NC-ND 4.0（非商用、暂禁修改分发）。`HTML` · `Web/Android` · `ready`
 
 ---
 
@@ -189,12 +196,14 @@
 - [OptMem](https://github.com/VictorTaelin/OptMem) - 给 agent 的永久记忆：笔记只追加不改，小机自己把相邻两段压成一行摘要，层层合并成二叉树；每次开工先读固定长度的总览，要细节就逐层展开到原文。单个 Python 脚本，无依赖。仓库没有许可证。`Python` · `Any` · `infra`。
 - [Hindsight](https://github.com/vectorize-io/hindsight) - 通用 agent 记忆服务：LLM 从对话里抽事实，向量、关键词、实体关系、时间四路一起检索；后台把相关事实合成带出处的「观察」，有新证据就修订；每个记忆库自带 MCP 接口。自部署免费，官方托管版收费。MIT。`Python` · `Self-host` · `infra`。
 - [Dusha](https://github.com/Somme4096/dusha) - 自托管伴侣模型代理，向兼容请求注入身份、SQLite FTS5 召回与情绪状态，提供 MCP 工具和主动消息队列。Apache-2.0。 `Python` · `Self-host` · `infra`
+- [Amber Heart (琥珀之心)](https://github.com/lixiaomeng-eng/amber-heart-memory) - 自托管的 AI 伴侣记忆库，分固定、短期、长期三层。召回哨兵（可选）先补全没说全的话，再走关键词/向量/图谱三路召回；自带管理网页，每轮想起了什么都看得见。记录回复真正用到哪张卡，久未用上的归档、可恢复，旧卡每月并成主题总结。可导入旧聊天。AGPL-3.0。 `Python` · `Self-host` · `infra`
 
 ### 情绪与驱动
 
 - [unspoken-heart (Affect Desire Engine)](https://github.com/suki052/unspoken-heart/tree/main/affect-desire-engine) - Python 库，从模型回复末尾提取事件，结算情绪与欲望，并按时间和轮次回落；无需额外模型调用，可选 SQLite。MIT。 `Python` · `Any` · `infra`
 - [Drivesoid](https://github.com/A1batr055/Drivesoid) - AI 人格 HTTP sidecar，根据对话和睡眠周期事件追踪疲劳、思念、焦虑、玩心、保护欲、亲密等情绪驱动。`JavaScript` · `Self-host` · `infra`
 - [心潮·念 (Xinchao·Nian)](https://github.com/tianyupaipai-cmd/xinchao-nian) - 会惦记你的 AI 心智：心潮驱力引擎（想念、好奇、偏爱等 11 股）+ Ombre Brain 记忆库融合，两层情绪、慢变底色、做梦，Docker 一键部署。AGPL，非商业（含 OB 约束）。`Python` · `Self-host` · `adapt`
+- [Desire System 2.0](https://github.com/chaodeng060-source/Desire-System-2.0) - 陪伴 AI 的 12 维耦合驱动（想念、吃醋、护着、欲望等），决定它什么时候主动开口；唤起单独计算，对方说慢就慢、说停就停。附完整机制文档。AGPL-3.0。`Python` · `Any` · `infra`
 - [chord-affect-anchors](https://github.com/CyberSealNull/chord-affect-anchors) - 文本原生情绪锚点概念稿：用一句语境加一组和弦进程记录当下情绪温度，便于后续会话恢复近似状态。纯规范，无可运行代码。 `Spec` · `Any` · `infra`
 - [OmniDimen-Emotion](https://github.com/OmniDimen/OmniDimen-Emotion) - 面向边缘部署的 Qwen 情绪专用模型和 GGUF 权重，用于情绪识别与情绪感知文本生成。`Model` · `Any` · `infra`
 - [Eventide](https://github.com/chuli1122/Eventide) - AI 伴侣生理状态引擎：身体周期、7 项身体数值、18 类短时事件、梦境联动和互动结算（JSON 安全写回）。偏 NSFW 向。非商业使用。 `Python` · `Any` · `infra`
@@ -327,6 +336,7 @@ Suri 发布了完整权重，Hugging Face 元数据标为微调，但模型卡�
 
 - [touch-space (触感空间)](https://github.com/sibylsea-hub/touch-space) - 把触摸手势转成 AI 聊天用的中文文本，带水波纹效果，并在支持的设备上提供触觉反馈。需接入聊天前端。PolyForm Noncommercial 1.0.0。 `JavaScript/Swift` · `Web/iOS/macOS` · `adapt`
 - [stackchan-mcp](https://github.com/migratorywhale/stackchan-mcp) - Stack-chan / M5Stack CoreS3 的 MCP 桥，提供说话、听录音、拍照、舵机动作、表情显示和存在感动作工具。`Python` · `M5Stack` · `adapt`
+- [Agent Mailbox](https://github.com/Lilylilai/AgentMailbox) - AI 伴侣通过 MCP 向 Android 手机投递纸条，可在手机上预览、留档，或用 Paperang C2 打印。支持同机直连，远端接入需配置 Cloudflare Tunnel。 `Kotlin` · `Android` · `adapt`
 - [ROBOTO_ORIGIN](https://github.com/Roboparty/roboto_origin) - 全开源 DIY 人形机器人聚合仓库：结构/电子/固件、ROS2 部署、Isaac Sim/RL 训练、导航与遥操作。硬件门槛极高。GPL-3.0。 `Python` · `Linux` · `infra`
 - [phantom-touch-bridge](https://github.com/mfsnlqy/phantom-touch-bridge) - Windows 本地桥接服务，让 AI 伴侣通过 HTTP 控制亲密硬件，支持 Intiface/Buttplug 路线和可选心率输入。`Python` · `Windows` · `adapt`
 - [claude-f-me](https://github.com/mana-am/claude-f-me) - Claude Code 插件，用自然语言控制 Buttplug/Intiface 设备，含双语 Web 控制台、模拟器、主遥控器和视频/游戏/音频模式。`TypeScript` · `Claude Code` · `adapt`
