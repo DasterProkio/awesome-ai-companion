@@ -194,7 +194,7 @@ Systems that preserve what happened, who the companion is, and what emotional st
 - [Hindsight](https://github.com/vectorize-io/hindsight) - General agent memory server: LLM fact extraction, four-way recall (vector, BM25, entity graph, time), evidence-backed observations refined over time, per-bank MCP. MIT; paid Cloud optional. `Python` · `Self-host` · `infra`.
 - [Dusha](https://github.com/Somme4096/dusha) - Self-hosted companion LLM proxy that injects identity, SQLite FTS5 recall, and affect into compatible requests, with MCP tools and a proactive queue. Apache-2.0. `Python` · `Self-host` · `infra`.
 - [Amber Heart (琥珀之心)](https://github.com/lixiaomeng-eng/amber-heart-memory) - Three-layer self-hosted companion memory: fills in what's unsaid before keyword/vector/graph recall, shows each turn's recalls in a web UI, archives unused cards, merges old ones monthly. AGPL-3.0. `Python` · `Self-host` · `infra`.
-
+- [EverMe](https://github.com/EverMind-AI/EverMe) - Open-source CLI and agent plugin suite for cross-device, cross-agent personal memory, connecting coding agents to EverMe or a self-hosted EverOS. Apache-2.0. `JavaScript` · `Self-host` · `infra`.
 ### Affect & Drives
 
 - [unspoken-heart (Affect Desire Engine)](https://github.com/suki052/unspoken-heart/tree/main/affect-desire-engine) - Python library that reads trailing events from model replies, settles mood and desire, and applies time- and turn-based decay without extra model calls. Optional SQLite. MIT. `Python` · `Any` · `infra`.
