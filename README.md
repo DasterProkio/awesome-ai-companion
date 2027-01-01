@@ -99,6 +99,7 @@ Chat clients, local workspaces, and web apps for day-to-day interaction with a c
 - [ChatNest UI](https://github.com/ugui3u/ChatNest-UI) - ChatGPT iOS-inspired SwiftUI app and static PWA. Explore the composer, history search, and simulated streaming replies. No model backend or ChatGPT account integration. MIT. `Swift/JavaScript` · `iOS 17+/Web` · `adapt`.
 
 ---
+- [Alook](https://github.com/alookai/alook) - Open-source (Apache-2.0) local-first multiplayer chat workspace where humans and persistent local agents (Claude Code, Codex, OpenCode, Cursor) collaborate in channels, threads, and DMs with local privacy filters and mobile/web access ([alook.ai](https://alook.ai)). `TypeScript` · `Cross-platform` · `ready`.
 
 ## Virtual Phones & Companion Spaces
 
