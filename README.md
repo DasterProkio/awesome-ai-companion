@@ -169,6 +169,7 @@ Systems that preserve what happened, who the companion is, and what emotional st
 
 ### Memory & Identity
 
+- [À demain](https://github.com/yanxiaotang/a-demain) - Sommeil carries diary entries, linked quotes and recent dialogue into a new chat. Souvenir selectively recalls older memories and avoids repeating handoff context. MIT. `JavaScript/Python` · `Self-host` · `adapt`.
 - [Bluntcore Intimacy Lab (钝核)](https://github.com/VITASID57/bluntcore-intimacy-lab) - 18+ Chinese resource archive on companion personas and long-term relationships, with guides and browser tools. Personal noncommercial use only; no public redistribution of adaptations. `Guide` · `Web` · `adapt`.
 - [Verdigris (铜绿)](https://github.com/3265807971-cloud/verdigris) - OpenAI-compatible memory gateway with append-only Markdown capture, Chinese FTS5 and date-based recall, and expandable storylines. Embeddings are optional. MIT. `Python/JavaScript` · `Self-host` · `adapt`.
 - [persona-loop](https://github.com/Eas00000n/persona-loop) - Agent skill for testing persona prompts on the target model: batch sampling, checks for repetitive phrasing, held-out scenarios, and a browser-based human blind test. MIT. `Python` · `Agent Skills` · `adapt`.

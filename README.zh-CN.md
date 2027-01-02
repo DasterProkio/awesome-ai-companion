@@ -171,6 +171,7 @@
 
 ### 记忆与身份
 
+- [À demain](https://github.com/yanxiaotang/a-demain) - Sommeil 用日记、关联原话和近期对话衔接新窗口；Souvenir 按需召回旧事，跳过换窗时已带入的记忆。MIT。 `JavaScript/Python` · `Self-host` · `adapt`
 - [Bluntcore Intimacy Lab (钝核)](https://github.com/VITASID57/bluntcore-intimacy-lab) - 18+ 中文伴侣资料库，收录人格与长期关系教程及网页工具。仅限个人非商业使用，未经授权不得公开再分发二改版。 `Guide` · `Web` · `adapt`
 - [Verdigris (铜绿)](https://github.com/3265807971-cloud/verdigris) - OpenAI 兼容记忆网关：只追加写入 Markdown 卡片，支持中文 FTS5、按日期召回与按需展开故事线。向量可选。MIT。 `Python/JavaScript` · `Self-host` · `adapt`
 - [persona-loop](https://github.com/Eas00000n/persona-loop) - 用目标模型迭代评测人设提示词的 Agent Skill：批量采样、检查重复话术、留出场景验证，并提供网页真人盲测。MIT。 `Python` · `Agent Skills` · `adapt`
